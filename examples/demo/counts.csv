@@ -1,0 +1,611 @@
+date,ingredient,quantity,unit
+2026-06-07,ground beef,50.35,kg
+2026-06-07,chicken breast,29.77,kg
+2026-06-07,pork shoulder,28.05,kg
+2026-06-07,salmon fillet,18.62,kg
+2026-06-07,shrimp,18.24,kg
+2026-06-07,tomatoes,25.29,kg
+2026-06-07,onions,19.76,kg
+2026-06-07,garlic,3.11,kg
+2026-06-07,romaine,20.68,kg
+2026-06-07,potatoes,74.69,kg
+2026-06-07,lemons,325,each
+2026-06-07,basil,1.68,kg
+2026-06-07,mushrooms,5.73,kg
+2026-06-07,arugula,2.73,kg
+2026-06-07,carrots,6.51,kg
+2026-06-07,cucumbers,5.77,kg
+2026-06-07,mozzarella,29.23,kg
+2026-06-07,parmesan,5.42,kg
+2026-06-07,butter,9.41,kg
+2026-06-07,heavy cream,17.25,l
+2026-06-07,eggs,21.48,dozen
+2026-06-07,cheddar,7.52,kg
+2026-06-07,flour,28.41,kg
+2026-06-07,pappardelle,22.28,kg
+2026-06-07,arborio rice,12.57,kg
+2026-06-07,olive oil,16.83,l
+2026-06-07,sugar,8.26,kg
+2026-06-07,burger buns,139,each
+2026-06-07,breadcrumbs,2.19,kg
+2026-06-07,red wine vinegar,2.56,l
+2026-06-07,dark chocolate,4.05,kg
+2026-06-07,sourdough loaf,17,each
+2026-06-07,crushed tomatoes,21.65,kg
+2026-06-07,coffee beans,6.48,kg
+2026-06-07,tea leaves,1.38,kg
+2026-06-07,sparkling water,56.50,l
+2026-06-14,ground beef,60.25,kg
+2026-06-14,chicken breast,31.05,kg
+2026-06-14,pork shoulder,20.97,kg
+2026-06-14,salmon fillet,19.22,kg
+2026-06-14,shrimp,12.80,kg
+2026-06-14,tomatoes,28.94,kg
+2026-06-14,onions,15.27,kg
+2026-06-14,garlic,3.71,kg
+2026-06-14,romaine,15.08,kg
+2026-06-14,potatoes,85.94,kg
+2026-06-14,lemons,327,each
+2026-06-14,basil,1.79,kg
+2026-06-14,mushrooms,6.10,kg
+2026-06-14,arugula,3.95,kg
+2026-06-14,carrots,12.70,kg
+2026-06-14,cucumbers,4.38,kg
+2026-06-14,mozzarella,26.38,kg
+2026-06-14,parmesan,6.00,kg
+2026-06-14,butter,8.58,kg
+2026-06-14,heavy cream,17.23,l
+2026-06-14,eggs,26.96,dozen
+2026-06-14,cheddar,5.65,kg
+2026-06-14,flour,32.06,kg
+2026-06-14,pappardelle,19.43,kg
+2026-06-14,arborio rice,11.14,kg
+2026-06-14,olive oil,18.96,l
+2026-06-14,sugar,15.23,kg
+2026-06-14,burger buns,147,each
+2026-06-14,breadcrumbs,0.62,kg
+2026-06-14,red wine vinegar,0.98,l
+2026-06-14,dark chocolate,3.82,kg
+2026-06-14,sourdough loaf,21,each
+2026-06-14,crushed tomatoes,25.78,kg
+2026-06-14,coffee beans,7.64,kg
+2026-06-14,tea leaves,1.57,kg
+2026-06-14,sparkling water,47.38,l
+2026-06-21,ground beef,55.86,kg
+2026-06-21,chicken breast,22.64,kg
+2026-06-21,pork shoulder,26.32,kg
+2026-06-21,salmon fillet,19.73,kg
+2026-06-21,shrimp,17.39,kg
+2026-06-21,tomatoes,24.01,kg
+2026-06-21,onions,18.99,kg
+2026-06-21,garlic,2.41,kg
+2026-06-21,romaine,14.30,kg
+2026-06-21,potatoes,86.50,kg
+2026-06-21,lemons,290,each
+2026-06-21,basil,1.64,kg
+2026-06-21,mushrooms,9.03,kg
+2026-06-21,arugula,3.19,kg
+2026-06-21,carrots,11.09,kg
+2026-06-21,cucumbers,7.73,kg
+2026-06-21,mozzarella,22.87,kg
+2026-06-21,parmesan,7.50,kg
+2026-06-21,butter,8.28,kg
+2026-06-21,heavy cream,17.59,l
+2026-06-21,eggs,17.82,dozen
+2026-06-21,cheddar,8.51,kg
+2026-06-21,flour,35.66,kg
+2026-06-21,pappardelle,18.64,kg
+2026-06-21,arborio rice,10.23,kg
+2026-06-21,olive oil,20.66,l
+2026-06-21,sugar,12.94,kg
+2026-06-21,burger buns,156,each
+2026-06-21,breadcrumbs,1.18,kg
+2026-06-21,red wine vinegar,3.68,l
+2026-06-21,dark chocolate,5.97,kg
+2026-06-21,sourdough loaf,12,each
+2026-06-21,crushed tomatoes,34.83,kg
+2026-06-21,coffee beans,3.33,kg
+2026-06-21,tea leaves,0.91,kg
+2026-06-21,sparkling water,61.34,l
+2026-06-28,ground beef,58.92,kg
+2026-06-28,chicken breast,29.81,kg
+2026-06-28,pork shoulder,21.71,kg
+2026-06-28,salmon fillet,20.68,kg
+2026-06-28,shrimp,17.13,kg
+2026-06-28,tomatoes,27.00,kg
+2026-06-28,onions,21.63,kg
+2026-06-28,garlic,2.87,kg
+2026-06-28,romaine,17.43,kg
+2026-06-28,potatoes,85.78,kg
+2026-06-28,lemons,325,each
+2026-06-28,basil,1.68,kg
+2026-06-28,mushrooms,9.20,kg
+2026-06-28,arugula,2.32,kg
+2026-06-28,carrots,8.13,kg
+2026-06-28,cucumbers,4.90,kg
+2026-06-28,mozzarella,21.63,kg
+2026-06-28,parmesan,7.37,kg
+2026-06-28,butter,8.22,kg
+2026-06-28,heavy cream,17.22,l
+2026-06-28,eggs,23.99,dozen
+2026-06-28,cheddar,6.25,kg
+2026-06-28,flour,25.78,kg
+2026-06-28,pappardelle,21.27,kg
+2026-06-28,arborio rice,11.22,kg
+2026-06-28,olive oil,17.45,l
+2026-06-28,sugar,9.70,kg
+2026-06-28,burger buns,159,each
+2026-06-28,breadcrumbs,2.01,kg
+2026-06-28,red wine vinegar,2.28,l
+2026-06-28,dark chocolate,4.94,kg
+2026-06-28,sourdough loaf,11,each
+2026-06-28,crushed tomatoes,26.79,kg
+2026-06-28,coffee beans,4.24,kg
+2026-06-28,tea leaves,1.19,kg
+2026-06-28,sparkling water,52.58,l
+2026-07-05,ground beef,68.62,kg
+2026-07-05,chicken breast,39.78,kg
+2026-07-05,pork shoulder,26.62,kg
+2026-07-05,salmon fillet,25.37,kg
+2026-07-05,shrimp,18.29,kg
+2026-07-05,tomatoes,28.44,kg
+2026-07-05,onions,21.01,kg
+2026-07-05,garlic,4.62,kg
+2026-07-05,romaine,18.24,kg
+2026-07-05,potatoes,93.12,kg
+2026-07-05,lemons,407,each
+2026-07-05,basil,1.47,kg
+2026-07-05,mushrooms,6.51,kg
+2026-07-05,arugula,2.82,kg
+2026-07-05,carrots,6.44,kg
+2026-07-05,cucumbers,4.23,kg
+2026-07-05,mozzarella,25.45,kg
+2026-07-05,parmesan,7.53,kg
+2026-07-05,butter,7.27,kg
+2026-07-05,heavy cream,22.57,l
+2026-07-05,eggs,25.60,dozen
+2026-07-05,cheddar,9.06,kg
+2026-07-05,flour,46.18,kg
+2026-07-05,pappardelle,19.78,kg
+2026-07-05,arborio rice,14.89,kg
+2026-07-05,olive oil,22.40,l
+2026-07-05,sugar,14.35,kg
+2026-07-05,burger buns,217,each
+2026-07-05,breadcrumbs,2.66,kg
+2026-07-05,red wine vinegar,4.65,l
+2026-07-05,dark chocolate,5.31,kg
+2026-07-05,sourdough loaf,14,each
+2026-07-05,crushed tomatoes,28.81,kg
+2026-07-05,coffee beans,5.62,kg
+2026-07-05,tea leaves,1.33,kg
+2026-07-05,sparkling water,58.87,l
+2026-07-12,ground beef,49.38,kg
+2026-07-12,chicken breast,27.81,kg
+2026-07-12,pork shoulder,22.05,kg
+2026-07-12,salmon fillet,19.29,kg
+2026-07-12,shrimp,13.65,kg
+2026-07-12,tomatoes,20.57,kg
+2026-07-12,onions,19.13,kg
+2026-07-12,garlic,3.04,kg
+2026-07-12,romaine,18.24,kg
+2026-07-12,potatoes,82.40,kg
+2026-07-12,lemons,382,each
+2026-07-12,basil,1.83,kg
+2026-07-12,mushrooms,7.83,kg
+2026-07-12,arugula,2.59,kg
+2026-07-12,carrots,13.19,kg
+2026-07-12,cucumbers,2.91,kg
+2026-07-12,mozzarella,26.60,kg
+2026-07-12,parmesan,7.18,kg
+2026-07-12,butter,7.80,kg
+2026-07-12,heavy cream,20.43,l
+2026-07-12,eggs,29.26,dozen
+2026-07-12,cheddar,5.96,kg
+2026-07-12,flour,28.32,kg
+2026-07-12,pappardelle,16.42,kg
+2026-07-12,arborio rice,15.12,kg
+2026-07-12,olive oil,17.46,l
+2026-07-12,sugar,10.90,kg
+2026-07-12,burger buns,140,each
+2026-07-12,breadcrumbs,1.48,kg
+2026-07-12,red wine vinegar,3.20,l
+2026-07-12,dark chocolate,4.26,kg
+2026-07-12,sourdough loaf,20,each
+2026-07-12,crushed tomatoes,23.30,kg
+2026-07-12,coffee beans,6.26,kg
+2026-07-12,tea leaves,1.56,kg
+2026-07-12,sparkling water,56.15,l
+2026-07-19,ground beef,63.32,kg
+2026-07-19,chicken breast,31.82,kg
+2026-07-19,pork shoulder,29.61,kg
+2026-07-19,salmon fillet,20.47,kg
+2026-07-19,shrimp,13.03,kg
+2026-07-19,tomatoes,29.95,kg
+2026-07-19,onions,21.04,kg
+2026-07-19,garlic,4.20,kg
+2026-07-19,romaine,18.25,kg
+2026-07-19,potatoes,87.31,kg
+2026-07-19,lemons,346,each
+2026-07-19,basil,1.70,kg
+2026-07-19,mushrooms,6.16,kg
+2026-07-19,arugula,3.91,kg
+2026-07-19,carrots,11.63,kg
+2026-07-19,cucumbers,5.95,kg
+2026-07-19,mozzarella,30.97,kg
+2026-07-19,parmesan,7.39,kg
+2026-07-19,butter,7.86,kg
+2026-07-19,heavy cream,19.28,l
+2026-07-19,eggs,23.21,dozen
+2026-07-19,cheddar,9.29,kg
+2026-07-19,flour,27.11,kg
+2026-07-19,pappardelle,21.40,kg
+2026-07-19,arborio rice,9.97,kg
+2026-07-19,olive oil,17.50,l
+2026-07-19,sugar,15.24,kg
+2026-07-19,burger buns,164,each
+2026-07-19,breadcrumbs,2.41,kg
+2026-07-19,red wine vinegar,1.93,l
+2026-07-19,dark chocolate,4.05,kg
+2026-07-19,sourdough loaf,14,each
+2026-07-19,crushed tomatoes,34.54,kg
+2026-07-19,coffee beans,7.73,kg
+2026-07-19,tea leaves,0.80,kg
+2026-07-19,sparkling water,56.83,l
+2026-07-26,ground beef,59.43,kg
+2026-07-26,chicken breast,31.71,kg
+2026-07-26,pork shoulder,28.08,kg
+2026-07-26,salmon fillet,23.69,kg
+2026-07-26,shrimp,15.11,kg
+2026-07-26,tomatoes,23.30,kg
+2026-07-26,onions,11.03,kg
+2026-07-26,garlic,2.91,kg
+2026-07-26,romaine,18.90,kg
+2026-07-26,potatoes,92.28,kg
+2026-07-26,lemons,288,each
+2026-07-26,basil,1.97,kg
+2026-07-26,mushrooms,5.45,kg
+2026-07-26,arugula,3.60,kg
+2026-07-26,carrots,8.47,kg
+2026-07-26,cucumbers,5.33,kg
+2026-07-26,mozzarella,18.93,kg
+2026-07-26,parmesan,7.07,kg
+2026-07-26,butter,8.70,kg
+2026-07-26,heavy cream,22.59,l
+2026-07-26,eggs,15.48,dozen
+2026-07-26,cheddar,6.61,kg
+2026-07-26,flour,32.61,kg
+2026-07-26,pappardelle,17.77,kg
+2026-07-26,arborio rice,10.80,kg
+2026-07-26,olive oil,20.54,l
+2026-07-26,sugar,11.22,kg
+2026-07-26,burger buns,169,each
+2026-07-26,breadcrumbs,1.22,kg
+2026-07-26,red wine vinegar,4.53,l
+2026-07-26,dark chocolate,4.04,kg
+2026-07-26,sourdough loaf,18,each
+2026-07-26,crushed tomatoes,26.24,kg
+2026-07-26,coffee beans,4.03,kg
+2026-07-26,tea leaves,0.98,kg
+2026-07-26,sparkling water,55.10,l
+2026-08-02,ground beef,52.10,kg
+2026-08-02,chicken breast,30.29,kg
+2026-08-02,pork shoulder,22.01,kg
+2026-08-02,salmon fillet,13.41,kg
+2026-08-02,shrimp,17.15,kg
+2026-08-02,tomatoes,24.65,kg
+2026-08-02,onions,23.17,kg
+2026-08-02,garlic,3.66,kg
+2026-08-02,garlic,4.06,kg
+2026-08-02,romaine,16.43,kg
+2026-08-02,potatoes,90.83,kg
+2026-08-02,lemons,282,each
+2026-08-02,basil,2.10,kg
+2026-08-02,mushrooms,8.20,kg
+2026-08-02,arugula,2.03,kg
+2026-08-02,carrots,5.97,kg
+2026-08-02,cucumbers,7.34,kg
+2026-08-02,mozzarella,22.03,kg
+2026-08-02,parmesan,5.97,kg
+2026-08-02,butter,8.89,kg
+2026-08-02,heavy cream,20.75,l
+2026-08-02,eggs,23.72,dozen
+2026-08-02,cheddar,9.40,kg
+2026-08-02,flour,46.37,kg
+2026-08-02,pappardelle,20.46,kg
+2026-08-02,arborio rice,14.41,kg
+2026-08-02,olive oil,17.63,l
+2026-08-02,sugar,8.30,kg
+2026-08-02,burger buns,165,each
+2026-08-02,breadcrumbs,2.05,kg
+2026-08-02,red wine vinegar,3.04,l
+2026-08-02,dark chocolate,4.06,kg
+2026-08-02,sourdough loaf,22,each
+2026-08-02,crushed tomatoes,36.62,kg
+2026-08-02,coffee beans,5.14,kg
+2026-08-02,tea leaves,1.21,kg
+2026-08-02,sparkling water,54.72,l
+2026-08-09,ground beef,58.83,kg
+2026-08-09,chicken breast,29.00,kg
+2026-08-09,pork shoulder,30.12,kg
+2026-08-09,salmon fillet,14.55,kg
+2026-08-09,shrimp,12.77,kg
+2026-08-09,tomatoes,22.04,kg
+2026-08-09,onions,14.20,kg
+2026-08-09,garlic,2.25,kg
+2026-08-09,romaine,14.08,kg
+2026-08-09,potatoes,85.59,kg
+2026-08-09,lemons,294,each
+2026-08-09,basil,1.99,kg
+2026-08-09,mushrooms,6.70,kg
+2026-08-09,arugula,2.19,kg
+2026-08-09,carrots,13.27,kg
+2026-08-09,cucumbers,4.18,kg
+2026-08-09,mozzarella,29.72,kg
+2026-08-09,parmesan,6.65,kg
+2026-08-09,butter,8.23,kg
+2026-08-09,heavy cream,15.17,l
+2026-08-09,eggs,15.49,dozen
+2026-08-09,cheddar,7.91,kg
+2026-08-09,flour,32.31,kg
+2026-08-09,pappardelle,20.09,kg
+2026-08-09,arborio rice,12.42,kg
+2026-08-09,olive oil,15.98,l
+2026-08-09,sugar,13.88,kg
+2026-08-09,burger buns,208,each
+2026-08-09,breadcrumbs,0.62,kg
+2026-08-09,red wine vinegar,1.49,l
+2026-08-09,dark chocolate,2.84,kg
+2026-08-09,sourdough loaf,13,each
+2026-08-09,crushed tomatoes,28.09,kg
+2026-08-09,coffee beans,6.21,kg
+2026-08-09,tea leaves,1.36,kg
+2026-08-09,sparkling water,44.91,l
+2026-08-16,ground beef,59.68,kg
+2026-08-16,chicken breast,28.34,kg
+2026-08-16,pork shoulder,26.66,kg
+2026-08-16,salmon fillet,17.84,kg
+2026-08-16,shrimp,17.34,kg
+2026-08-16,tomatoes,23.96,kg
+2026-08-16,onions,16.95,kg
+2026-08-16,garlic,3.15,kg
+2026-08-16,romaine,17.47,kg
+2026-08-16,potatoes,87.54,kg
+2026-08-16,lemons,350,each
+2026-08-16,basil,1.55,kg
+2026-08-16,mushrooms,6.01,kg
+2026-08-16,carrots,11.27,kg
+2026-08-16,cucumbers,6.11,kg
+2026-08-16,mozzarella,24.24,kg
+2026-08-16,parmesan,5.80,kg
+2026-08-16,butter,7.78,kg
+2026-08-16,heavy cream,21.73,l
+2026-08-16,eggs,20.38,dozen
+2026-08-16,cheddar,6.18,kg
+2026-08-16,flour,37.99,kg
+2026-08-16,pappardelle,11.96,kg
+2026-08-16,arborio rice,11.96,kg
+2026-08-16,olive oil,18.15,l
+2026-08-16,sugar,8.81,kg
+2026-08-16,burger buns,175,each
+2026-08-16,breadcrumbs,2.32,kg
+2026-08-16,red wine vinegar,4.10,l
+2026-08-16,dark chocolate,3.66,kg
+2026-08-16,sourdough loaf,16,each
+2026-08-16,crushed tomatoes,20.66,kg
+2026-08-16,coffee beans,7.16,kg
+2026-08-16,tea leaves,1.60,kg
+2026-08-16,sparkling water,56.12,l
+2026-08-23,ground beef,56.72,kg
+2026-08-23,chicken breast,33.37,kg
+2026-08-23,pork shoulder,28.73,kg
+2026-08-23,salmon fillet,23.56,kg
+2026-08-23,shrimp,18.47,kg
+2026-08-23,tomatoes,19.52,kg
+2026-08-23,onions,19.27,kg
+2026-08-23,garlic,4.18,kg
+2026-08-23,romaine,21.56,kg
+2026-08-23,potatoes,81.86,kg
+2026-08-23,lemons,295,each
+2026-08-23,basil,1.47,kg
+2026-08-23,mushrooms,5.25,kg
+2026-08-23,arugula,2.21,kg
+2026-08-23,carrots,8.93,kg
+2026-08-23,cucumbers,8.48,kg
+2026-08-23,mozzarella,20.48,kg
+2026-08-23,parmesan,4.71,kg
+2026-08-23,butter,7.02,kg
+2026-08-23,heavy cream,18.26,l
+2026-08-23,eggs,26.74,dozen
+2026-08-23,cheddar,7.32,kg
+2026-08-23,flour,37.61,kg
+2026-08-23,pappardelle,23.38,kg
+2026-08-23,arborio rice,10.01,kg
+2026-08-23,olive oil,19.84,l
+2026-08-23,sugar,13.93,kg
+2026-08-23,burger buns,129,each
+2026-08-23,breadcrumbs,1.02,kg
+2026-08-23,red wine vinegar,25.40,l
+2026-08-23,dark chocolate,57.80,kg
+2026-08-23,sourdough loaf,21,each
+2026-08-23,crushed tomatoes,28.82,kg
+2026-08-23,coffee beans,8.18,kg
+2026-08-23,tea leaves,0.93,kg
+2026-08-23,sparkling water,43.14,l
+2026-08-30,ground beef,60.28,kg
+2026-08-30,chicken breast,31.89,kg
+2026-08-30,pork shoulder,22.99,kg
+2026-08-30,salmon fillet,22.76,kg
+2026-08-30,shrimp,13.62,kg
+2026-08-30,tomatoes,24.02,kg
+2026-08-30,onions,21.13,kg
+2026-08-30,garlic,2.99,kg
+2026-08-30,romaine,15.69,kg
+2026-08-30,potatoes,57.90,kg
+2026-08-30,lemons,269,each
+2026-08-30,basil,1.71,kg
+2026-08-30,mushrooms,6.57,kg
+2026-08-30,arugula,3.49,kg
+2026-08-30,carrots,15.99,kg
+2026-08-30,cucumbers,4.96,kg
+2026-08-30,mozzarella,24.24,kg
+2026-08-30,parmesan,5.72,kg
+2026-08-30,butter,6.96,kg
+2026-08-30,heavy cream,21.55,l
+2026-08-30,eggs,9.58,dozen
+2026-08-30,cheddar,5.34,kg
+2026-08-30,flour,36.18,kg
+2026-08-30,pappardelle,18.87,kg
+2026-08-30,arborio rice,15.40,kg
+2026-08-30,olive oil,17.66,l
+2026-08-30,sugar,9.69,kg
+2026-08-30,burger buns,189,each
+2026-08-30,breadcrumbs,1.55,kg
+2026-08-30,red wine vinegar,1.16,l
+2026-08-30,dark chocolate,5.80,kg
+2026-08-30,sourdough loaf,14,each
+2026-08-30,crushed tomatoes,19.62,kg
+2026-08-30,coffee beans,4.02,kg
+2026-08-30,tea leaves,1.30,kg
+2026-08-30,sparkling water,51.31,l
+2026-09-06,ground beef,52.55,kg
+2026-09-06,chicken breast,26.21,kg
+2026-09-06,pork shoulder,26.19,kg
+2026-09-06,salmon fillet,22.47,kg
+2026-09-06,shrimp,15.91,kg
+2026-09-06,tomatoes,15.79,kg
+2026-09-06,onions,13.50,kg
+2026-09-06,garlic,3.74,kg
+2026-09-06,romaine,17.49,kg
+2026-09-06,potatoes,94.71,kg
+2026-09-06,lemons,342,each
+2026-09-06,basil,1.94,kg
+2026-09-06,mushrooms,6.89,kg
+2026-09-06,arugula,4.10,kg
+2026-09-06,carrots,12.60,kg
+2026-09-06,cucumbers,3.88,kg
+2026-09-06,mozzarella,29.11,kg
+2026-09-06,parmesan,7.20,kg
+2026-09-06,butter,6.59,kg
+2026-09-06,heavy cream,18.28,l
+2026-09-06,eggs,14.90,dozen
+2026-09-06,cheddar,8.00,kg
+2026-09-06,flour,45.30,kg
+2026-09-06,pappardelle,19.07,kg
+2026-09-06,arborio rice,15.68,kg
+2026-09-06,olive oil,21.58,l
+2026-09-06,sugar,15.43,kg
+2026-09-06,burger buns,184,each
+2026-09-06,breadcrumbs,2.19,kg
+2026-09-06,red wine vinegar,4.35,l
+2026-09-06,dark chocolate,3.81,kg
+2026-09-06,sourdough loaf,19,each
+2026-09-06,crushed tomatoes,26.00,kg
+2026-09-06,coffee beans,5.18,kg
+2026-09-06,tea leaves,1.42,kg
+2026-09-06,sparkling water,68.25,l
+2026-09-13,ground beef,60.32,kg
+2026-09-13,chicken breast,34.36,kg
+2026-09-13,pork shoulder,23.85,kg
+2026-09-13,shrimp,14.99,kg
+2026-09-13,tomatoes,11.93,kg
+2026-09-13,onions,18.74,kg
+2026-09-13,garlic,3.10,kg
+2026-09-13,romaine,11.69,kg
+2026-09-13,potatoes,76.35,kg
+2026-09-13,lemons,355,each
+2026-09-13,basil,1.72,kg
+2026-09-13,mushrooms,8.37,kg
+2026-09-13,arugula,3.43,kg
+2026-09-13,carrots,10.22,kg
+2026-09-13,cucumbers,3.88,kg
+2026-09-13,mozzarella,29.84,kg
+2026-09-13,parmesan,6.77,kg
+2026-09-13,butter,7.19,kg
+2026-09-13,heavy cream,20.87,l
+2026-09-13,eggs,22.82,dozen
+2026-09-13,cheddar,4.67,kg
+2026-09-13,flour,51.64,kg
+2026-09-13,pappardelle,22.12,kg
+2026-09-13,arborio rice,10.82,kg
+2026-09-13,olive oil,15.52,l
+2026-09-13,sugar,12.13,kg
+2026-09-13,burger buns,113,each
+2026-09-13,breadcrumbs,0.95,kg
+2026-09-13,red wine vinegar,3.65,l
+2026-09-13,dark chocolate,4.20,kg
+2026-09-13,sourdough loaf,13,each
+2026-09-13,crushed tomatoes,33.99,kg
+2026-09-13,coffee beans,6.54,kg
+2026-09-13,tea leaves,1.71,kg
+2026-09-13,sparkling water,53.24,l
+2026-09-20,ground beef,57.94,kg
+2026-09-20,chicken breast,32.34,kg
+2026-09-20,pork shoulder,29.83,kg
+2026-09-20,salmon fillet,23.48,kg
+2026-09-20,shrimp,17.12,kg
+2026-09-20,tomatoes,18.00,kg
+2026-09-20,onions,22.21,kg
+2026-09-20,garlic,2.59,kg
+2026-09-20,romaine,18.58,kg
+2026-09-20,potatoes,80.89,kg
+2026-09-20,lemons,377,each
+2026-09-20,basil,1.96,kg
+2026-09-20,mushrooms,7.27,kg
+2026-09-20,arugula,3.08,kg
+2026-09-20,carrots,7.81,kg
+2026-09-20,cucumbers,3.66,kg
+2026-09-20,mozzarella,29.38,kg
+2026-09-20,parmesan,6.37,kg
+2026-09-20,butter,6.96,kg
+2026-09-20,heavy cream,21.85,l
+2026-09-20,eggs,16.51,dozen
+2026-09-20,cheddar,7.59,kg
+2026-09-20,flour,30.61,kg
+2026-09-20,pappardelle,22.47,kg
+2026-09-20,arborio rice,12.12,kg
+2026-09-20,olive oil,19.54,l
+2026-09-20,sugar,9.44,kg
+2026-09-20,burger buns,171,each
+2026-09-20,breadcrumbs,1.66,kg
+2026-09-20,red wine vinegar,3.00,l
+2026-09-20,dark chocolate,4.65,kg
+2026-09-20,sourdough loaf,18,each
+2026-09-20,crushed tomatoes,27.60,kg
+2026-09-20,tea leaves,0.99,kg
+2026-09-20,sparkling water,74.49,l
+2026-09-27,ground beef,53.46,kg
+2026-09-27,chicken breast,27.57,kg
+2026-09-27,pork shoulder,31.56,kg
+2026-09-27,salmon fillet,21.47,kg
+2026-09-27,shrimp,10.90,kg
+2026-09-27,tomatoes,11.33,kg
+2026-09-27,onions,16.46,kg
+2026-09-27,garlic,3.67,kg
+2026-09-27,romaine,17.93,kg
+2026-09-27,potatoes,69.95,kg
+2026-09-27,lemons,229,each
+2026-09-27,basil,1.57,kg
+2026-09-27,mushrooms,6.97,kg
+2026-09-27,arugula,2.30,kg
+2026-09-27,carrots,15.65,kg
+2026-09-27,cucumbers,3.43,kg
+2026-09-27,mozzarella,28.67,kg
+2026-09-27,parmesan,5.74,kg
+2026-09-27,butter,6.35,kg
+2026-09-27,heavy cream,18.39,l
+2026-09-27,eggs,23.41,dozen
+2026-09-27,cheddar,5.34,kg
+2026-09-27,flour,42.57,kg
+2026-09-27,pappardelle,14.37,kg
+2026-09-27,arborio rice,13.22,kg
+2026-09-27,olive oil,17.83,l
+2026-09-27,sugar,14.22,kg
+2026-09-27,burger buns,134,each
+2026-09-27,breadcrumbs,2.60,kg
+2026-09-27,red wine vinegar,2.33,l
+2026-09-27,dark chocolate,3.74,kg
+2026-09-27,sourdough loaf,20,each
+2026-09-27,crushed tomatoes,34.53,kg
+2026-09-27,coffee beans,4.21,kg
+2026-09-27,tea leaves,1.13,kg
+2026-09-27,sparkling water,52.95,l

@@ -1,0 +1,31 @@
+file,line,rule,severity,subject,field,dollars,text
+counts.csv,0,MC009,review,arugula,date,0.00,"arugula is counted on other dates but has no count row on 2026-08-16, and it was used next to that date"
+counts.csv,0,MC009,review,coffee beans,date,0.00,"coffee beans is counted on other dates but has no count row on 2026-09-20, and it was used next to that date"
+counts.csv,0,MC009,review,salmon fillet,date,0.00,"salmon fillet is counted on other dates but has no count row on 2026-09-13, and it was used next to that date"
+counts.csv,298,DQ005,error,garlic,ingredient,0.00,garlic is counted twice on 2026-08-02
+counts.csv,427,MC008,review,red wine vinegar,quantity,130.36,actual usage of red wine vinegar for 2026-08-16 to 2026-08-23 is -21.30 l (opening 4.10 + purchased 0.00 - closing 25.40): a count to check
+counts.csv,428,MC008,review,dark chocolate,quantity,911.16,actual usage of dark chocolate for 2026-08-16 to 2026-08-23 is -46.64 kg (opening 3.66 + purchased 7.50 - closing 57.80): a count to check
+invoices.csv,205,MC004,review,carrots,price,4.55,"$2.25 a kg, up 25.3% from $1.80 on 2026-06-12 (invoice RP-08874), over the 15% limit"
+invoices.csv,399,MC005,review,tomatoes,pack_unit,0.00,"pack unit lb from Riverbend Produce, which has invoiced tomatoes in kg before (13 lines)"
+invoices.csv,615,MC005,review,coffee beans,pack_unit,0.00,"pack unit lb from Summit Beverage Supply, which has invoiced coffee beans in kg before (7 lines)"
+invoices.csv,644,MC004,review,basil,price,12.15,"$33.20 a kg, up 32.3% from $25.10 on 2026-07-29 (invoice RP-08894), over the 15% limit"
+invoices.csv,738,DQ004,error,butter,price,0.00,price: '1O5.00' is not an amount
+invoices.csv,816,DQ002,error,romain,ingredient,0.00,ingredient romain is not in ingredients.csv
+invoices.csv,979,DQ005,error,mozzarella,invoice,0.00,invoice HD-05510 already has a line for mozzarella
+invoices.csv,1137,MC004,review,mushrooms,price,7.79,"$12.52 a kg, up 26.2% from $9.92 on 2026-09-18 (invoice RP-08916), over the 15% limit"
+recipes.csv,16,DQ002,error,Tomato bruschetta,component,0.00,component basil leaves is neither an ingredient nor a recipe
+recipes.csv,25,MC001,review,Truffle fries,component,0.00,"truffle paste has no invoice line on or before 2026-09-27, so it has no price"
+recipes.csv,28,MC002,review,Truffle fries,unit,0.00,1.00 tbsp of black pepper cannot convert to its count unit kg: no conversion row for this ingredient
+recipes.csv,74,MC001,review,Mushroom risotto,component,0.00,"saffron has no invoice line on or before 2026-09-27, so it has no price"
+recipes.csv,75,MC002,review,Mushroom risotto,unit,0.00,1.00 bunch of chives cannot convert to its count unit kg: no conversion row for this ingredient
+recipes.csv,77,MC010,review,Pork shoulder,quantity,0.00,"1,500.00 g of potatoes in one portion, over the 400 g limit for produce"
+recipes.csv,78,MC010,review,Pork shoulder,quantity,0.00,"500.00 g of onions in one portion, over the 400 g limit for produce"
+recipes.csv,133,MC003,review,salsa verde,component,0.00,"salsa verde uses herb oil, which leads back to salsa verde"
+sales.csv,5,MC006,review,Chef's daily special,item,0.00,Chef's daily special has no recipe in recipes.csv; 769 portions made have no theoretical usage and no plate cost
+sales.csv,254,DQ003,error,Fish tacos,item,0.00,item Fish tacos is not in menu.csv
+sales.csv,519,DQ003,error,Bistro burgr,item,0.00,item Bistro burgr is not in menu.csv
+sales.csv,1915,DQ001,error,Espresso,date,0.00,date: '2026-06-31' is not a real date
+sales.csv,2384,DQ004,error,Iced tea,quantity,0.00,quantity 'two' is not a whole number above zero
+sales.csv,2439,MC007,review,Summer gazpacho,date,19.00,"2 sold on 2026-09-19, outside the item's active dates (2026-05-15 to 2026-08-31)"
+sales.csv,2571,MC007,review,Summer gazpacho,date,19.00,"2 sold on 2026-09-25, outside the item's active dates (2026-05-15 to 2026-08-31)"
+waste.csv,144,DQ001,error,romaine,date,0.00,date: '07/14/2026' is not a date in the form YYYY-MM-DD

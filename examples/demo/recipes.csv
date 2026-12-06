@@ -1,0 +1,133 @@
+recipe,component,quantity,unit,batch_qty,batch_unit
+Tomato bruschetta,sourdough loaf,0.125,each,,
+Tomato bruschetta,tomatoes,120,g,,
+Tomato bruschetta,basil,5,g,,
+Tomato bruschetta,garlic,5,g,,
+Tomato bruschetta,olive oil,15,ml,,
+Tomato bruschetta,salt,1,g,,
+Caesar salad,romaine,150,g,,
+Caesar salad,parmesan,2,tbsp,,
+Caesar salad,sourdough loaf,0.0625,each,,
+Caesar salad,lemons,0.25,each,,
+Caesar salad,aioli,0.03,l,,
+Meatballs,ground beef,90,g,,
+Meatballs,breadcrumbs,15,g,,
+Meatballs,eggs,0.25,each,,
+Tomato bruschetta,basil leaves,3,g,,
+Meatballs,parmesan,10,g,,
+Meatballs,tomato sauce,0.12,l,,
+Shrimp skewers,shrimp,120,g,,
+Shrimp skewers,garlic,5,g,,
+Shrimp skewers,lemons,0.5,each,,
+Shrimp skewers,olive oil,10,ml,,
+Shrimp skewers,parsley,5,g,,
+Truffle fries,potatoes,250,g,,
+Truffle fries,truffle paste,5,g,,
+Truffle fries,parmesan,10,g,,
+Truffle fries,olive oil,30,ml,,
+Truffle fries,black pepper,1,tbsp,,
+Truffle fries,salt,2,g,,
+Summer gazpacho,tomatoes,250,g,,
+Summer gazpacho,cucumbers,100,g,,
+Summer gazpacho,onions,30,g,,
+Summer gazpacho,olive oil,20,ml,,
+Summer gazpacho,red wine vinegar,10,ml,,
+Summer gazpacho,garlic,3,g,,
+Bistro burger,ground beef,180,g,,
+Bistro burger,burger buns,1,each,,
+Bistro burger,cheddar,30,g,,
+Bistro burger,romaine,20,g,,
+Bistro burger,tomatoes,40,g,,
+Bistro burger,onions,20,g,,
+Bistro burger,potatoes,220,g,,
+Bistro burger,olive oil,20,ml,,
+Bistro burger,aioli,0.02,l,,
+Beef ragu pappardelle,ground beef,160,g,,
+Beef ragu pappardelle,pappardelle,120,g,,
+Beef ragu pappardelle,tomato sauce,0.15,l,,
+Beef ragu pappardelle,parmesan,15,g,,
+Beef ragu pappardelle,onions,30,g,,
+Beef ragu pappardelle,carrots,30,g,,
+Roast chicken,chicken breast,220,g,,
+Roast chicken,potatoes,200,g,,
+Roast chicken,butter,20,g,,
+Roast chicken,garlic,8,g,,
+Roast chicken,lemons,0.5,each,,
+Roast chicken,parsley,5,g,,
+Grilled salmon,salmon fillet,180,g,,
+Grilled salmon,arborio rice,70,g,,
+Grilled salmon,butter,15,g,,
+Grilled salmon,lemons,0.5,each,,
+Grilled salmon,arugula,30,g,,
+Grilled salmon,vinaigrette,0.02,l,,
+Margherita pizza,pizza dough,1,each,,
+Margherita pizza,pizza sauce,0.09,l,,
+Margherita pizza,mozzarella,120,g,,
+Margherita pizza,basil,6,g,,
+Margherita pizza,olive oil,10,ml,,
+Mushroom risotto,arborio rice,100,g,,
+Mushroom risotto,mushrooms,120,g,,
+Mushroom risotto,parmesan,20,g,,
+Mushroom risotto,butter,20,g,,
+Mushroom risotto,onions,30,g,,
+Mushroom risotto,heavy cream,40,ml,,
+Mushroom risotto,saffron,0.1,g,,
+Mushroom risotto,chives,1,bunch,,
+Pork shoulder,pork shoulder,250,g,,
+Pork shoulder,potatoes,1500,g,,
+Pork shoulder,onions,500,g,,
+Pork shoulder,carrots,60,g,,
+Pork shoulder,olive oil,15,ml,,
+Shrimp pappardelle,pappardelle,110,g,,
+Shrimp pappardelle,shrimp,110,g,,
+Shrimp pappardelle,garlic,6,g,,
+Shrimp pappardelle,heavy cream,60,ml,,
+Shrimp pappardelle,parmesan,10,g,,
+Shrimp pappardelle,parsley,4,g,,
+Chocolate mousse,dark chocolate,60,g,,
+Chocolate mousse,heavy cream,80,ml,,
+Chocolate mousse,eggs,1,each,,
+Chocolate mousse,sugar,20,g,,
+Lemon tart,flour,0.25,cup,,
+Lemon tart,butter,2,tbsp,,
+Lemon tart,sugar,30,g,,
+Lemon tart,eggs,1,each,,
+Lemon tart,lemons,0.5,each,,
+Lemon tart,heavy cream,20,ml,,
+Panna cotta,heavy cream,120,ml,,
+Panna cotta,sugar,25,g,,
+Panna cotta,lemons,0.25,each,,
+House lemonade,lemons,1.5,each,,
+House lemonade,sugar,30,g,,
+House lemonade,sparkling water,300,ml,,
+Espresso,coffee beans,18,g,,
+Iced tea,tea leaves,6,g,,
+Iced tea,sugar,15,g,,
+Iced tea,lemons,0.25,each,,
+tomato sauce,crushed tomatoes,3,kg,4,l
+tomato sauce,olive oil,150,ml,4,l
+tomato sauce,garlic,60,g,4,l
+tomato sauce,onions,400,g,4,l
+tomato sauce,basil,30,g,4,l
+tomato sauce,salt,20,g,4,l
+pizza sauce,tomato sauce,1.8,l,2,l
+pizza sauce,olive oil,50,ml,2,l
+pizza sauce,basil,10,g,2,l
+pizza dough,flour,2,kg,10,each
+pizza dough,olive oil,60,ml,10,each
+pizza dough,salt,40,g,10,each
+pizza dough,sugar,20,g,10,each
+aioli,eggs,4,each,0.5,l
+aioli,olive oil,400,ml,0.5,l
+aioli,garlic,30,g,0.5,l
+aioli,lemons,1,each,0.5,l
+vinaigrette,olive oil,700,ml,1,l
+vinaigrette,red wine vinegar,250,ml,1,l
+vinaigrette,garlic,20,g,1,l
+vinaigrette,sugar,15,g,1,l
+herb oil,olive oil,450,ml,0.5,l
+herb oil,parsley,50,g,0.5,l
+herb oil,salsa verde,0.1,l,0.5,l
+salsa verde,parsley,80,g,0.5,l
+salsa verde,olive oil,300,ml,0.5,l
+salsa verde,herb oil,0.1,l,0.5,l

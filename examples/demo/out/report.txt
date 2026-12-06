@@ -1,0 +1,115 @@
+menu-cost 0.1.0
+All data is synthetic: Synthetic Bistro (fictional) and its suppliers are invented. This is a review tool, not accounting advice. Every finding is a difference in the records to review, not a conclusion about anyone. Thresholds are local policy examples.
+
+Policy: Example food cost review policy
+Cost method: latest (latest invoice price on or before the date)
+Window 2026-06-07 to 2026-09-27 (after the first count to the last): 17 count dates, 16 count periods
+Rows: 1186 invoice lines, 131 recipe lines, 2611 sales rows, 609 count rows, 219 waste rows; data-quality errors 10 (rows left out), review findings 20
+Food sales $458,924.25 on 41,391 items sold; comps 128 items ($1,515.75 at menu price) and voids 57 items are not in food sales
+Theoretical food cost 24.1% ($96,768.70 of plate cost on $402,048.75 of sales, 18 items with a complete cost)
+Counted ingredients, 570 measured ingredient-periods: theoretical $97,085.55, actual $94,535.86, variance -$2,549.69, of which logged waste $1,480.45 and unexplained -$4,030.14
+Without open recipe findings, 538 ingredient-periods: theoretical $88,146.21, actual $90,419.26, variance $2,273.05, of which logged waste $1,354.84 and unexplained $918.21 (by ingredient, over $1,330.02 and under -$411.81)
+Left out: onions and potatoes (unexplained -$4,948.35), named on a recipe line with an open review finding, so their theoretical usage cannot be trusted until the recipe is checked
+
+Story: The unit price of ground beef rose 43.3%, from $9.82 to $14.07 a kg, between 2026-06-07 and 2026-09-27; the supplier changed from Northfield Provisions to Copperline Meats on 2026-07-09. With menu prices unchanged, 2 menu items that use it moved above target: Beef ragu pappardelle from 30.0% to 37.2% of its $11.00 menu price (plate cost $3.30 to $4.09, main target 32%); Bistro burger from 29.9% to 36.2% of its $13.00 menu price (plate cost $3.89 to $4.70, main target 32%). Separately, mozzarella used more than its recipes account for in 13 of 16 count periods: actual usage ran 12.5% above theoretical usage after logged waste was taken out, $522.14 over the window, while logged waste of $83.46 is shown on its own. To investigate: portioning, receiving or recipe accuracy.
+
+Food cost by menu category (plate cost x sold / sales, complete costs only)
+category  items  sold   sales        food cost  target  above  incomplete
+starter   6      8966   $89,201.50   20.2%      28.0%   0      1
+main      9      20098  $298,268.50  27.8%      32.0%   3      2
+dessert   3      3762   $30,196.50   16.6%      26.0%   0      0
+drink     3      8565   $41,257.75   13.2%      22.0%   0      0
+
+Menu items (plate cost on the first and last count date)
+item                   category  price   cost first  cost last  food cost  target  status      sold
+Chocolate mousse       dessert   $9.50   $1.85       $1.93      20.3%      26.0%   within      1545
+Lemon tart             dessert   $7.00   $0.98       $0.98      14.0%      26.0%   within      1385
+Panna cotta            dessert   $7.00   $0.77       $0.82      11.7%      26.0%   within      832
+Espresso               drink     $3.25   $0.43       $0.45      13.8%      22.0%   within      3457
+House lemonade         drink     $7.25   $0.98       $1.03      14.2%      22.0%   within      3105
+Iced tea               drink     $3.75   $0.31       $0.34      9.1%       22.0%   within      2003
+Beef ragu pappardelle  main      $11.00  $3.30       $4.09      37.2%      32.0%   above       2493
+Bistro burger          main      $13.00  $3.89       $4.70      36.2%      32.0%   above       3757
+Chef's daily special   main      $24.00  -           -          -          32.0%   incomplete  711
+Grilled salmon         main      $17.25  $6.23       $6.41      37.2%      32.0%   above       2235
+Margherita pizza       main      $11.00  $2.20       $2.10      19.1%      32.0%   within      3415
+Mushroom risotto       main      $15.50  $2.69       $2.79      18.0%      32.0%   incomplete  1593
+Pork shoulder          main      $21.50  $5.41       $5.09      23.7%      32.0%   within      1726
+Roast chicken          main      $16.00  $2.77       $2.82      17.6%      32.0%   within      2835
+Shrimp pappardelle     main      $16.25  $3.67       $3.94      24.2%      32.0%   within      1333
+Caesar salad           starter   $10.00  $1.97       $2.08      20.8%      28.0%   within      1813
+Meatballs              starter   $10.25  $1.65       $2.07      20.2%      28.0%   within      1324
+Shrimp skewers         starter   $15.50  $2.94       $3.14      20.3%      28.0%   within      1298
+Summer gazpacho        starter   $9.50   $1.84       $1.94      20.4%      28.0%   within      884
+Tomato bruschetta      starter   $8.50   $1.52       $1.61      18.9%      28.0%   within      1631
+Truffle fries          starter   $7.50   $0.98       $0.93      12.4%      28.0%   incomplete  2016
+
+Price creep, largest first (unit price on the first and last count date)
+ingredient      unit  first   last    change  suppliers
+ground beef     kg    $9.82   $14.07  43.3%   Copperline Meats, Northfield Provisions
+onions          kg    $1.59   $1.80   13.0%   Riverbend Produce
+parmesan        kg    $24.21  $27.25  12.5%   Hilltop Dairy
+burger buns     each  $0.55   $0.62   11.8%   Granary Dry Goods
+tomatoes        kg    $4.22   $4.63   9.9%    Riverbend Produce
+tea leaves      kg    $30.15  $32.94  9.3%    Summit Beverage Supply
+sourdough loaf  each  $4.54   $4.95   9.0%    Granary Dry Goods
+cheddar         kg    $12.89  $13.96  8.3%    Hilltop Dairy
+heavy cream     l     $5.21   $5.63   7.9%    Hilltop Dairy
+shrimp          kg    $19.63  $21.15  7.7%    Lakeshore Seafood
+
+Usage variance by counted ingredient (unexplained = actual - theoretical - logged waste)
+ingredient        measured  over  under  negative  unexplained %  waste    unexplained
+mozzarella        16        13    0      0         12.5%          $83.46   $522.14
+ground beef       16        0     0      0         2.3%           $185.05  $319.54
+chicken breast    16        0     0      0         1.5%           $38.63   $81.85
+pork shoulder     16        0     0      0         2.3%           $18.33   $71.05
+lemons            16        0     0      0         1.3%           $191.52  $58.93
+tomatoes          16        1     0      0         2.1%           $100.23  $55.69
+parmesan          16        0     0      0         1.4%           $83.93   $46.10
+arborio rice      16        0     0      0         2.0%           $8.87    $33.67
+mushrooms         16        0     0      0         1.7%           $68.74   $33.43
+eggs              16        0     0      0         2.1%           $35.00   $28.13
+salmon fillet     14        0     0      0         0.3%           $138.83  $26.35
+heavy cream       16        0     0      0         1.1%           $35.14   $23.91
+basil             16        0     0      0         0.7%           $33.03   $9.85
+cheddar           16        0     0      0         0.6%           $16.57   $8.74
+tea leaves        16        0     0      0         1.2%           $1.24    $4.75
+sparkling water   16        0     0      0         0.3%           $3.31    $2.34
+breadcrumbs       16        0     0      0         2.0%           $0.84    $1.82
+cucumbers         16        1     0      0         0.5%           $2.60    $1.67
+red wine vinegar  16        1     0      1         0.0%           $0.92    $0.06
+romaine           16        0     0      0         -0.2%          $59.00   -$3.45
+coffee beans      14        1     0      0         -0.3%          $2.27    -$3.71
+sugar             16        0     0      0         -1.9%          $1.22    -$4.97
+arugula           14        0     0      0         -0.6%          $29.93   -$5.04
+butter            16        0     0      0         -0.4%          $17.36   -$6.44
+garlic            16        0     0      0         -1.1%          $19.08   -$7.67
+carrots           16        0     0      0         -2.3%          $12.36   -$8.49
+flour             16        0     0      0         -2.0%          $4.08    -$16.26
+sourdough loaf    16        0     0      0         -1.4%          $4.95    -$20.46
+crushed tomatoes  16        0     0      0         -2.0%          $13.28   -$34.77
+burger buns       16        0     0      0         -1.6%          $29.97   -$35.82
+pappardelle       16        0     0      0         -1.3%          $40.68   -$39.60
+dark chocolate    16        1     0      1         -1.8%          $5.27    -$43.00
+olive oil         16        0     0      0         -1.6%          $9.24    -$74.74
+shrimp            16        0     0      0         -1.7%          $59.91   -$107.39
+onions            16        0     16     0         -66.9%         $33.10   -$1,477.16
+potatoes          16        0     16     0         -51.5%         $92.51   -$3,471.19
+
+Findings by rule (a record can carry more than one)
+rule   severity  count  title
+DQ001  error     2      Unreadable date
+DQ002  error     2      Unknown ingredient
+DQ003  error     2      Unknown menu item
+DQ004  error     2      Unreadable value
+DQ005  error     2      Duplicate row
+MC001  review    2      Recipe uses an ingredient with no price
+MC002  review    2      Unit cannot convert
+MC003  review    1      Sub-recipe cycle
+MC004  review    3      Invoice price jump over policy
+MC005  review    2      Pack unit differs from history
+MC006  review    1      Menu item sold with no recipe
+MC007  review    2      Sales for an inactive item
+MC008  review    2      Negative actual usage (count error)
+MC009  review    3      Count missing for an ingredient used
+MC010  review    2      Recipe quantity implausible for its category

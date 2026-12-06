@@ -1,0 +1,45 @@
+# menu-cost policy. These are LOCAL POLICY EXAMPLES for Synthetic Bistro (fictional).
+# Every number is a choice a kitchen manager might make, not a standard, and not accounting
+# advice. Check your own menu and suppliers, then edit these.
+
+[policy]
+name = "Example food cost review policy"
+# How an ingredient is priced on a date. "latest": the unit price of the most recent invoice
+# line on or before that date. "weighted_average": every invoice line in the average_days days
+# up to that date, weighted by the quantity bought (the latest line when none is that recent).
+cost_method = "latest"
+average_days = 28
+# An invoice unit price more than this percent above the ingredient's previous invoice line
+# (MC004).
+price_jump_pct = 15
+# An ingredient-period is over or under when actual usage less theoretical usage less logged
+# waste is more than this percent of theoretical usage.
+variance_tolerance_pct = 5
+# Menu engineering: an item is popular when its share of its category's sales is at least this
+# percent of an even share (the common 70% rule).
+popularity_pct = 70
+# MC010: a menu item recipe line asking for more of one ingredient per portion than this, by
+# ingredient category, for ingredients counted by weight or volume, and more than
+# portion_max_each for ingredients counted by the piece.
+portion_max_each = 6
+# Story finder: the ingredient whose unit price rose most, by at least story_min_rise_pct,
+# first count date against the last; and the counted ingredient whose unexplained variance was
+# over tolerance in at least story_min_period_share percent of its periods (and at least
+# story_min_periods periods).
+story_min_rise_pct = 15
+story_min_period_share = 75
+story_min_periods = 4
+
+# Target food cost percent (plate cost over menu price) by menu category.
+[targets]
+starter = 28
+main = 32
+dessert = 26
+drink = 22
+
+[portion_max]
+protein = "450 g"
+produce = "400 g"
+dairy = "250 g"
+dry = "350 g"
+beverage = "500 ml"

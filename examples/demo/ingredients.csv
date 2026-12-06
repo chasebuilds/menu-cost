@@ -1,0 +1,43 @@
+ingredient,category,count_unit,yield_pct
+ground beef,protein,kg,100
+chicken breast,protein,kg,92
+pork shoulder,protein,kg,78
+salmon fillet,protein,kg,88
+shrimp,protein,kg,95
+tomatoes,produce,kg,92
+onions,produce,kg,90
+garlic,produce,kg,85
+romaine,produce,kg,75
+potatoes,produce,kg,85
+lemons,produce,each,100
+basil,produce,kg,70
+mushrooms,produce,kg,95
+arugula,produce,kg,90
+carrots,produce,kg,88
+cucumbers,produce,kg,90
+chives,produce,kg,90
+parsley,produce,kg,80
+mozzarella,dairy,kg,100
+parmesan,dairy,kg,100
+butter,dairy,kg,100
+heavy cream,dairy,l,100
+eggs,dairy,each,100
+cheddar,dairy,kg,100
+flour,dry,kg,100
+pappardelle,dry,kg,100
+arborio rice,dry,kg,100
+olive oil,dry,l,100
+sugar,dry,kg,100
+burger buns,dry,each,100
+breadcrumbs,dry,kg,100
+red wine vinegar,dry,l,100
+dark chocolate,dry,kg,100
+sourdough loaf,dry,each,100
+crushed tomatoes,dry,kg,100
+black pepper,dry,kg,100
+salt,dry,kg,100
+saffron,dry,g,100
+truffle paste,dry,kg,100
+coffee beans,beverage,kg,100
+tea leaves,beverage,kg,100
+sparkling water,beverage,l,100

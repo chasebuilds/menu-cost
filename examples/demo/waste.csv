@@ -1,0 +1,221 @@
+date,ingredient,quantity,unit,reason
+2026-06-01,carrots,0.24,kg,spoiled
+2026-06-03,cucumbers,0.11,kg,expired
+2026-06-03,mushrooms,0.34,kg,spoiled
+2026-06-05,arugula,0.20,kg,spoiled
+2026-06-05,cucumbers,0.20,kg,expired
+2026-06-06,carrots,0.94,kg,burnt
+2026-06-06,onions,1.77,kg,dropped
+2026-06-06,pork shoulder,1206,g,dropped
+2026-06-06,potatoes,3.93,kg,burnt
+2026-06-07,cucumbers,0.67,kg,dropped
+2026-06-08,basil,0.15,kg,spoiled
+2026-06-08,burger buns,8,each,overproduction
+2026-06-08,lemons,26,each,spoiled
+2026-06-09,lemons,15,each,spoiled
+2026-06-09,potatoes,6.43,kg,spoiled
+2026-06-10,eggs,14,each,dropped
+2026-06-10,parmesan,232,g,spoiled
+2026-06-11,basil,90,g,dropped
+2026-06-11,onions,1565,g,spoiled
+2026-06-13,breadcrumbs,0.12,kg,spoiled
+2026-06-14,mushrooms,0.91,kg,expired
+2026-06-14,onions,0.89,kg,spoiled
+2026-06-15,basil,0.09,kg,spoiled
+2026-06-16,parmesan,0.24,kg,overproduction
+2026-06-16,potatoes,2333,g,dropped
+2026-06-17,potatoes,5.42,kg,dropped
+2026-06-17,shrimp,846,g,expired
+2026-06-18,basil,0.14,kg,spoiled
+2026-06-20,arborio rice,1.67,kg,overproduction
+2026-06-20,eggs,13,each,spoiled
+2026-06-21,mushrooms,680,g,dropped
+2026-06-21,onions,0.65,kg,expired
+2026-06-21,tomatoes,3.06,kg,overproduction
+2026-06-22,arugula,0.12,kg,overproduction
+2026-06-22,carrots,0.49,kg,overproduction
+2026-06-22,eggs,3,each,overproduction
+2026-06-22,parmesan,0.31,kg,overproduction
+2026-06-22,shrimp,211,g,spoiled
+2026-06-24,arugula,89,g,dropped
+2026-06-24,potatoes,3.12,kg,spoiled
+2026-06-24,tomatoes,2.62,kg,overproduction
+2026-06-25,mushrooms,0.54,kg,expired
+2026-06-27,garlic,0.50,kg,expired
+2026-06-27,romaine,1.15,kg,overproduction
+2026-06-28,mushrooms,0.24,kg,spoiled
+2026-06-29,carrots,394,g,dropped
+2026-06-29,ground beef,1.27,kg,spoiled
+2026-06-30,eggs,4,each,burnt
+2026-07-01,basil,0.15,kg,overproduction
+2026-07-01,carrots,0.43,kg,expired
+2026-07-01,cucumbers,0.27,kg,burnt
+2026-07-01,lemons,33,each,burnt
+2026-07-01,parmesan,507,g,dropped
+2026-07-02,sparkling water,3.59,l,spoiled
+2026-07-03,carrots,1.19,kg,dropped
+2026-07-03,heavy cream,1.31,l,spoiled
+2026-07-03,mushrooms,791,g,dropped
+2026-07-04,arugula,0.57,kg,overproduction
+2026-07-04,romaine,2.46,kg,dropped
+2026-07-05,cucumbers,435,g,spoiled
+2026-07-05,eggs,19,each,dropped
+2026-07-05,garlic,0.16,kg,expired
+2026-07-06,lemons,14,each,dropped
+2026-07-06,olive oil,0.88,l,overproduction
+2026-07-07,mushrooms,0.41,kg,spoiled
+2026-07-07,romaine,1.01,kg,dropped
+2026-07-09,onions,1.34,kg,burnt
+2026-07-10,onions,1.93,kg,burnt
+2026-07-10,tomatoes,1.60,kg,overproduction
+2026-07-11,carrots,838,g,expired
+2026-07-11,pappardelle,1.32,kg,expired
+2026-07-13,lemons,19,each,expired
+2026-07-13,parmesan,0.14,kg,dropped
+2026-07-14,basil,163,g,dropped
+2026-07-14,carrots,0.55,kg,expired
+2026-07-14,onions,364,g,spoiled
+2026-07-14,romaine,1052,g,overproduction
+2026-07-15,basil,131,g,spoiled
+2026-07-16,onions,1021,g,overproduction
+2026-07-17,lemons,13,each,spoiled
+2026-07-17,mushrooms,1072,g,dropped
+2026-07-17,shrimp,1.11,kg,burnt
+2026-07-18,crushed tomatoes,2.71,kg,expired
+2026-07-18,onions,2293,g,expired
+2026-07-18,potatoes,4.25,kg,burnt
+2026-07-18,romaine,2.34,kg,burnt
+2026-07-20,garlic,0.23,kg,dropped
+2026-07-20,lemons,26,each,dropped
+2026-07-20,mozzarella,0.42,kg,expired
+2026-07-20,potatoes,3.25,kg,dropped
+2026-07-21,onions,0.92,kg,overproduction
+2026-07-22,sugar,0.32,kg,overproduction
+2026-07-23,breadcrumbs,66,g,overproduction
+2026-07-23,crushed tomatoes,1826,g,spoiled
+2026-07-23,garlic,0.33,kg,dropped
+2026-07-24,carrots,1.01,kg,burnt
+2026-07-24,onions,1.91,kg,burnt
+2026-07-24,tomatoes,2.58,kg,spoiled
+2026-07-25,cheddar,463,g,spoiled
+2026-07-25,lemons,36,each,dropped
+2026-07-25,mozzarella,2.18,kg,spoiled
+2026-07-26,eggs,17,each,dropped
+2026-07-27,mozzarella,1.37,kg,overproduction
+2026-07-28,chicken breast,1098,g,dropped
+2026-07-28,heavy cream,0.84,l,burnt
+2026-07-28,parmesan,0.28,kg,overproduction
+2026-07-29,burger buns,7,each,dropped
+2026-07-29,parmesan,402,g,dropped
+2026-07-29,tomatoes,1.29,kg,spoiled
+2026-07-30,garlic,0.36,kg,expired
+2026-07-31,mozzarella,0.86,kg,expired
+2026-08-01,potatoes,5.12,kg,burnt
+2026-08-01,salmon fillet,1.20,kg,overproduction
+2026-08-01,tomatoes,4.69,kg,dropped
+2026-08-02,arugula,0.10,kg,dropped
+2026-08-02,eggs,9,each,overproduction
+2026-08-02,ground beef,2.10,kg,burnt
+2026-08-03,arugula,0.06,kg,burnt
+2026-08-03,basil,0.13,kg,dropped
+2026-08-04,butter,314,g,dropped
+2026-08-04,eggs,9,each,overproduction
+2026-08-05,arugula,0.15,kg,dropped
+2026-08-05,onions,820,g,dropped
+2026-08-05,potatoes,6.27,kg,overproduction
+2026-08-06,cheddar,0.20,kg,spoiled
+2026-08-06,garlic,132,g,burnt
+2026-08-06,onions,1.34,kg,expired
+2026-08-07,salmon fillet,1925,g,burnt
+2026-08-08,heavy cream,2861,ml,spoiled
+2026-08-10,heavy cream,0.69,l,overproduction
+2026-08-11,ground beef,3.11,kg,expired
+2026-08-12,ground beef,3.42,kg,spoiled
+2026-08-12,salmon fillet,0.50,kg,expired
+2026-08-14,mozzarella,2216,g,spoiled
+2026-08-14,tomatoes,2.18,kg,spoiled
+2026-08-15,pappardelle,2.75,kg,overproduction
+2026-08-15,pork shoulder,1.47,kg,overproduction
+2026-08-16,basil,0.11,kg,spoiled
+2026-08-16,parmesan,0.15,kg,dropped
+2026-08-16,salmon fillet,1.52,kg,overproduction
+2026-08-17,arugula,0.06,kg,overproduction
+2026-08-17,carrots,0.33,kg,overproduction
+07/14/2026,romaine,0.40,kg,spoiled
+2026-08-17,cheddar,101,g,dropped
+2026-08-17,lemons,12,each,spoiled
+2026-08-17,parmesan,0.11,kg,burnt
+2026-08-17,romaine,0.87,kg,dropped
+2026-08-18,eggs,7,each,overproduction
+2026-08-18,red wine vinegar,0.04,l,overproduction
+2026-08-19,cheddar,0.27,kg,expired
+2026-08-20,tea leaves,0.04,kg,spoiled
+2026-08-21,arugula,0.34,kg,spoiled
+2026-08-22,red wine vinegar,0.07,l,expired
+2026-08-23,lemons,22,each,dropped
+2026-08-23,mushrooms,0.54,kg,overproduction
+2026-08-23,parmesan,0.66,kg,burnt
+2026-08-24,lemons,8,each,dropped
+2026-08-24,mushrooms,0.26,kg,expired
+2026-08-24,pork shoulder,0.47,kg,overproduction
+2026-08-24,tomatoes,1.28,kg,expired
+2026-08-25,garlic,0.11,kg,overproduction
+2026-08-26,arugula,85,g,burnt
+2026-08-27,cucumbers,0.15,kg,dropped
+2026-08-27,lemons,29,each,burnt
+2026-08-27,mushrooms,0.47,kg,dropped
+2026-08-27,potatoes,4.01,kg,burnt
+2026-08-29,coffee beans,92,g,expired
+2026-08-29,lemons,44,each,overproduction
+2026-08-29,potatoes,12461,g,expired
+2026-08-30,eggs,18,each,overproduction
+2026-08-30,parmesan,0.22,kg,burnt
+2026-08-30,potatoes,11.25,kg,dropped
+2026-08-31,mozzarella,0.77,kg,expired
+2026-09-01,heavy cream,754,ml,expired
+2026-09-01,onions,1.11,kg,expired
+2026-09-01,romaine,0.99,kg,overproduction
+2026-09-02,arugula,0.18,kg,dropped
+2026-09-02,basil,134,g,dropped
+2026-09-02,mozzarella,584,g,expired
+2026-09-02,pork shoulder,0.52,kg,dropped
+2026-09-04,dark chocolate,0.27,kg,overproduction
+2026-09-04,ground beef,5.67,kg,dropped
+2026-09-04,tomatoes,1.70,kg,expired
+2026-09-06,arugula,0.15,kg,dropped
+2026-09-06,garlic,0.33,kg,spoiled
+2026-09-07,arugula,0.19,kg,overproduction
+2026-09-09,burger buns,12,each,overproduction
+2026-09-09,shrimp,0.84,kg,dropped
+2026-09-10,mushrooms,0.87,kg,burnt
+2026-09-10,salmon fillet,1.13,kg,burnt
+2026-09-11,romaine,1991,g,spoiled
+2026-09-12,burger buns,23,each,expired
+2026-09-13,tomatoes,0.72,kg,expired
+2026-09-14,parmesan,0.10,kg,spoiled
+2026-09-14,pork shoulder,0.97,kg,overproduction
+2026-09-15,carrots,0.66,kg,dropped
+2026-09-16,lemons,9,each,dropped
+2026-09-16,onions,1421,g,expired
+2026-09-17,onions,1.09,kg,overproduction
+2026-09-18,chicken breast,3.10,kg,spoiled
+2026-09-20,butter,803,g,dropped
+2026-09-20,carrots,719,g,burnt
+2026-09-20,red wine vinegar,0.04,l,burnt
+2026-09-21,salmon fillet,0.52,kg,dropped
+2026-09-21,tomatoes,1061,g,overproduction
+2026-09-22,mushrooms,0.16,kg,expired
+2026-09-22,sugar,0.69,kg,expired
+2026-09-23,cheddar,175,g,expired
+2026-09-24,carrots,0.30,kg,burnt
+2026-09-24,chicken breast,0.64,kg,spoiled
+2026-09-24,lemons,42,each,spoiled
+2026-09-24,tomatoes,0.41,kg,dropped
+2026-09-25,potatoes,9.25,kg,dropped
+2026-09-25,sourdough loaf,1,each,burnt
+2026-09-26,arugula,490,g,dropped
+2026-09-26,flour,3.81,kg,burnt
+2026-09-26,lemons,63,each,burnt
+2026-09-26,onions,1036,g,burnt
+2026-09-27,butter,0.73,kg,spoiled
+2026-09-27,pappardelle,1.97,kg,overproduction

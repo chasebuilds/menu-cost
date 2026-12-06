@@ -1,0 +1,1190 @@
+invoice,date,supplier,ingredient,pack,pack_qty,pack_unit,packs,price
+GD-05254,2026-06-01,Granary Dry Goods,flour,sack 25 kg,25,kg,2,27.77
+GD-05254,2026-06-01,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,5,38.84
+GD-05254,2026-06-01,Granary Dry Goods,arborio rice,case 5 kg,5,kg,4,26.03
+GD-05254,2026-06-01,Granary Dry Goods,olive oil,tin 5 l,5,l,5,55.47
+GD-05254,2026-06-01,Granary Dry Goods,sugar,sack 10 kg,10,kg,2,12.12
+GD-05254,2026-06-01,Granary Dry Goods,burger buns,case 48 each,48,each,5,26.63
+GD-05254,2026-06-01,Granary Dry Goods,breadcrumbs,"partial case, 1.5 kg of bag 2 kg",1.5,kg,1,6.77
+GD-05254,2026-06-01,Granary Dry Goods,red wine vinegar,case 4 x 1 l,4,l,1,24.07
+GD-05254,2026-06-01,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,3,45.44
+GD-05254,2026-06-01,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,2,54.16
+GD-05254,2026-06-01,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,3,41.95
+GD-05254,2026-06-01,Granary Dry Goods,black pepper,tub 0.5 kg,0.5,kg,1,10.94
+GD-05254,2026-06-01,Granary Dry Goods,salt,box 3 kg,3,kg,1,4.53
+HD-05482,2026-06-01,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,104.69
+HD-05482,2026-06-01,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,48.10
+HD-05482,2026-06-01,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,46.40
+HD-05482,2026-06-01,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,31.16
+HD-05482,2026-06-01,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,57.67
+HD-05482,2026-06-01,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,64.49
+LS-06435,2026-06-01,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,117.32
+LS-06435,2026-06-01,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,98.16
+NP-04819,2026-06-01,Northfield Provisions,ground beef,case 4 x 2.5 kg,10,kg,4,97.11
+NP-04819,2026-06-01,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,3,62.69
+NP-04819,2026-06-01,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,2,45.12
+RP-08869,2026-06-01,Riverbend Produce,tomatoes,case 10 kg,10,kg,3,41.89
+RP-08869,2026-06-01,Riverbend Produce,onions,sack 10 kg,10,kg,2,15.92
+RP-08869,2026-06-01,Riverbend Produce,garlic,bag 2 kg,2,kg,2,18.00
+RP-08869,2026-06-01,Riverbend Produce,romaine,case 6 kg,6,kg,3,28.73
+RP-08869,2026-06-01,Riverbend Produce,potatoes,sack 20 kg,20,kg,5,27.82
+RP-08869,2026-06-01,Riverbend Produce,lemons,case 100 each,100,each,4,44.87
+RP-08869,2026-06-01,Riverbend Produce,basil,box 0.5 kg,0.5,kg,4,13.11
+RP-08869,2026-06-01,Riverbend Produce,mushrooms,case 3 kg,3,kg,3,29.66
+RP-08869,2026-06-01,Riverbend Produce,arugula,case 2 kg,2,kg,2,28.17
+RP-08869,2026-06-01,Riverbend Produce,carrots,sack 10 kg,10,kg,1,17.96
+RP-08869,2026-06-01,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,14.97
+RP-08869,2026-06-01,Riverbend Produce,chives,box 0.25 kg,0.25,kg,1,8.07
+RP-08869,2026-06-01,Riverbend Produce,parsley,box 0.5 kg,0.5,kg,1,5.98
+SB-06985,2026-06-01,Summit Beverage Supply,coffee beans,bag 5 x 1 kg,5,kg,1,119.07
+SB-06985,2026-06-01,Summit Beverage Supply,tea leaves,bag 1 kg,1,kg,1,29.96
+SB-06985,2026-06-01,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,2,16.11
+HD-05483,2026-06-02,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,105.65
+HD-05483,2026-06-02,Hilltop Dairy,parmesan,piece 2 kg,2,kg,3,48.13
+HD-05483,2026-06-02,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,2,45.98
+HD-05483,2026-06-02,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,31.20
+HD-05483,2026-06-02,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,57.17
+HD-05483,2026-06-02,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,65.02
+LS-06436,2026-06-02,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,4,117.35
+LS-06436,2026-06-02,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,3,98.75
+NP-04820,2026-06-02,Northfield Provisions,ground beef,case 4 x 2.5 kg,10,kg,3,98.25
+NP-04820,2026-06-02,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,2,63.37
+NP-04820,2026-06-02,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,2,45.16
+RP-08870,2026-06-03,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,41.97
+RP-08870,2026-06-03,Riverbend Produce,onions,sack 10 kg,10,kg,2,16.02
+RP-08870,2026-06-03,Riverbend Produce,garlic,bag 2 kg,2,kg,1,18.12
+RP-08870,2026-06-03,Riverbend Produce,romaine,case 6 kg,6,kg,3,28.97
+RP-08870,2026-06-03,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,28.16
+RP-08870,2026-06-03,Riverbend Produce,lemons,case 100 each,100,each,3,44.70
+RP-08870,2026-06-03,Riverbend Produce,basil,box 0.5 kg,0.5,kg,4,13.11
+RP-08870,2026-06-03,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.30
+RP-08870,2026-06-03,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.95
+RP-08870,2026-06-03,Riverbend Produce,carrots,sack 10 kg,10,kg,1,17.82
+RP-08870,2026-06-03,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,15.08
+SB-06986,2026-06-03,Summit Beverage Supply,coffee beans,bag 5 x 1 kg,5,kg,1,119.10
+SB-06986,2026-06-03,Summit Beverage Supply,tea leaves,bag 1 kg,1,kg,1,30.15
+SB-06986,2026-06-03,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,4,16.31
+GD-05255,2026-06-04,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.42
+GD-05255,2026-06-04,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,3,39.17
+GD-05255,2026-06-04,Granary Dry Goods,arborio rice,case 5 kg,5,kg,3,26.19
+GD-05255,2026-06-04,Granary Dry Goods,olive oil,tin 5 l,5,l,4,54.61
+GD-05255,2026-06-04,Granary Dry Goods,burger buns,case 48 each,48,each,3,26.55
+GD-05255,2026-06-04,Granary Dry Goods,breadcrumbs,bag 2 kg,2,kg,1,8.99
+GD-05255,2026-06-04,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,45.37
+GD-05255,2026-06-04,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,54.47
+GD-05255,2026-06-04,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,42.01
+NP-04821,2026-06-04,Northfield Provisions,ground beef,case 4 x 2.5 kg,10,kg,6,98.22
+NP-04821,2026-06-04,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,4,62.73
+NP-04821,2026-06-04,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,4,44.42
+HD-05484,2026-06-05,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,106.03
+HD-05484,2026-06-05,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,48.42
+HD-05484,2026-06-05,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,46.27
+HD-05484,2026-06-05,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,31.27
+HD-05484,2026-06-05,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,57.12
+HD-05484,2026-06-05,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,64.44
+LS-06437,2026-06-05,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,118.42
+LS-06437,2026-06-05,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,98.16
+RP-08871,2026-06-05,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,42.16
+RP-08871,2026-06-05,Riverbend Produce,onions,sack 10 kg,10,kg,1,15.88
+RP-08871,2026-06-05,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.96
+RP-08871,2026-06-05,Riverbend Produce,romaine,case 6 kg,6,kg,2,28.52
+RP-08871,2026-06-05,Riverbend Produce,potatoes,sack 20 kg,20,kg,3,27.93
+RP-08871,2026-06-05,Riverbend Produce,lemons,case 100 each,100,each,2,44.93
+RP-08871,2026-06-05,Riverbend Produce,basil,box 0.5 kg,0.5,kg,2,13.12
+RP-08871,2026-06-05,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.43
+RP-08871,2026-06-05,Riverbend Produce,arugula,case 2 kg,2,kg,1,28.08
+RP-08871,2026-06-05,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,14.92
+GD-05256,2026-06-08,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.52
+GD-05256,2026-06-08,Granary Dry Goods,pappardelle,"partial case, 3 kg of case 6 x 1 kg",3,kg,1,19.23
+GD-05256,2026-06-08,Granary Dry Goods,arborio rice,case 5 kg,5,kg,1,25.98
+GD-05256,2026-06-08,Granary Dry Goods,olive oil,tin 5 l,5,l,2,54.48
+GD-05256,2026-06-08,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.68
+GD-05256,2026-06-08,Granary Dry Goods,burger buns,case 48 each,48,each,2,26.61
+GD-05256,2026-06-08,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,46.41
+GD-05256,2026-06-08,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,43.09
+RP-08872,2026-06-08,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,41.76
+RP-08872,2026-06-08,Riverbend Produce,potatoes,sack 20 kg,20,kg,2,27.23
+RP-08872,2026-06-08,Riverbend Produce,lemons,case 100 each,100,each,1,44.28
+RP-08872,2026-06-08,Riverbend Produce,basil,"partial case, 0.25 kg of box 0.5 kg",0.25,kg,1,6.37
+RP-08872,2026-06-08,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,29.24
+RP-08872,2026-06-08,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.95
+RP-08872,2026-06-08,Riverbend Produce,carrots,sack 10 kg,10,kg,1,17.99
+HD-05485,2026-06-09,Hilltop Dairy,mozzarella,"partial case, 7.5 kg of case 4 x 2.5 kg",7.5,kg,1,78.01
+HD-05485,2026-06-09,Hilltop Dairy,parmesan,piece 2 kg,2,kg,3,48.04
+HD-05485,2026-06-09,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.52
+HD-05485,2026-06-09,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,1,32.04
+HD-05485,2026-06-09,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,56.77
+HD-05485,2026-06-09,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,65.93
+LS-06438,2026-06-09,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,118.76
+LS-06438,2026-06-09,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,1,99.56
+NP-04822,2026-06-09,Northfield Provisions,ground beef,case 4 x 2.5 kg,10,kg,2,97.51
+NP-04822,2026-06-09,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,1,62.37
+NP-04822,2026-06-09,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,1,44.89
+RP-08873,2026-06-10,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,42.28
+RP-08873,2026-06-10,Riverbend Produce,onions,sack 10 kg,10,kg,2,16.08
+RP-08873,2026-06-10,Riverbend Produce,garlic,bag 2 kg,2,kg,2,18.17
+RP-08873,2026-06-10,Riverbend Produce,romaine,case 6 kg,6,kg,2,29.23
+RP-08873,2026-06-10,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,27.03
+RP-08873,2026-06-10,Riverbend Produce,lemons,case 100 each,100,each,3,44.43
+RP-08873,2026-06-10,Riverbend Produce,basil,box 0.5 kg,0.5,kg,4,12.69
+RP-08873,2026-06-10,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.29
+RP-08873,2026-06-10,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.53
+RP-08873,2026-06-10,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,14.98
+SB-06987,2026-06-10,Summit Beverage Supply,coffee beans,bag 5 x 1 kg,5,kg,1,120.68
+SB-06987,2026-06-10,Summit Beverage Supply,tea leaves,bag 1 kg,1,kg,1,30.02
+SB-06987,2026-06-10,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,3,16.34
+GD-05257,2026-06-11,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.20
+GD-05257,2026-06-11,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,4,38.90
+GD-05257,2026-06-11,Granary Dry Goods,arborio rice,case 5 kg,5,kg,3,26.13
+GD-05257,2026-06-11,Granary Dry Goods,olive oil,tin 5 l,5,l,4,53.84
+GD-05257,2026-06-11,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.83
+GD-05257,2026-06-11,Granary Dry Goods,burger buns,case 48 each,48,each,3,26.23
+GD-05257,2026-06-11,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,46.40
+GD-05257,2026-06-11,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,2,54.85
+GD-05257,2026-06-11,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,2,43.01
+NP-04823,2026-06-11,Northfield Provisions,ground beef,case 4 x 2.5 kg,10,kg,7,98.64
+NP-04823,2026-06-11,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,5,62.34
+NP-04823,2026-06-11,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,3,45.31
+HD-05486,2026-06-12,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,105.00
+HD-05486,2026-06-12,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,47.83
+HD-05486,2026-06-12,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.45
+HD-05486,2026-06-12,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,31.75
+HD-05486,2026-06-12,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,56.92
+LS-06439,2026-06-12,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,119.78
+LS-06439,2026-06-12,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,99.54
+RP-08874,2026-06-12,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,41.85
+RP-08874,2026-06-12,Riverbend Produce,onions,"partial case, 7.5 kg of sack 10 kg",7.5,kg,1,12.21
+RP-08874,2026-06-12,Riverbend Produce,garlic,bag 2 kg,2,kg,1,18.27
+RP-08874,2026-06-12,Riverbend Produce,romaine,case 6 kg,6,kg,2,29.02
+RP-08874,2026-06-12,Riverbend Produce,potatoes,sack 20 kg,20,kg,3,27.29
+RP-08874,2026-06-12,Riverbend Produce,lemons,case 100 each,100,each,3,44.36
+RP-08874,2026-06-12,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.84
+RP-08874,2026-06-12,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.12
+RP-08874,2026-06-12,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.41
+RP-08874,2026-06-12,Riverbend Produce,carrots,sack 10 kg,10,kg,1,17.99
+RP-08874,2026-06-12,Riverbend Produce,cucumbers,"partial case, 2.5 kg of case 5 kg",2.5,kg,1,7.49
+GD-05258,2026-06-15,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.33
+GD-05258,2026-06-15,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,1,38.20
+GD-05258,2026-06-15,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,26.46
+GD-05258,2026-06-15,Granary Dry Goods,olive oil,tin 5 l,5,l,2,55.08
+GD-05258,2026-06-15,Granary Dry Goods,burger buns,case 48 each,48,each,2,26.31
+GD-05258,2026-06-15,Granary Dry Goods,breadcrumbs,bag 2 kg,2,kg,1,9.00
+GD-05258,2026-06-15,Granary Dry Goods,red wine vinegar,case 4 x 1 l,4,l,1,24.38
+GD-05258,2026-06-15,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,45.98
+GD-05258,2026-06-15,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,43.65
+GD-05258,2026-06-15,Granary Dry Goods,black pepper,tub 0.5 kg,0.5,kg,1,10.80
+GD-05258,2026-06-15,Granary Dry Goods,salt,box 3 kg,3,kg,1,4.47
+RP-08875,2026-06-15,Riverbend Produce,onions,sack 10 kg,10,kg,1,15.98
+RP-08875,2026-06-15,Riverbend Produce,romaine,"partial case, 4.5 kg of case 6 kg",4.5,kg,1,22.06
+RP-08875,2026-06-15,Riverbend Produce,potatoes,sack 20 kg,20,kg,1,27.16
+RP-08875,2026-06-15,Riverbend Produce,lemons,case 100 each,100,each,1,44.66
+RP-08875,2026-06-15,Riverbend Produce,basil,box 0.5 kg,0.5,kg,1,12.81
+RP-08875,2026-06-15,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,29.46
+RP-08875,2026-06-15,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,15.30
+RP-08875,2026-06-15,Riverbend Produce,chives,box 0.25 kg,0.25,kg,1,8.03
+RP-08875,2026-06-15,Riverbend Produce,parsley,box 0.5 kg,0.5,kg,1,5.84
+HD-05487,2026-06-16,Hilltop Dairy,mozzarella,"partial case, 7.5 kg of case 4 x 2.5 kg",7.5,kg,1,77.88
+HD-05487,2026-06-16,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,48.28
+HD-05487,2026-06-16,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,44.99
+HD-05487,2026-06-16,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,1,31.47
+HD-05487,2026-06-16,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,67.04
+LS-06440,2026-06-16,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,119.65
+LS-06440,2026-06-16,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,98.25
+NP-04824,2026-06-16,Northfield Provisions,ground beef,case 4 x 2.5 kg,10,kg,1,96.42
+NP-04824,2026-06-16,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,1,61.65
+NP-04824,2026-06-16,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,1,44.37
+RP-08876,2026-06-17,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,41.67
+RP-08876,2026-06-17,Riverbend Produce,onions,sack 10 kg,10,kg,1,16.00
+RP-08876,2026-06-17,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.95
+RP-08876,2026-06-17,Riverbend Produce,romaine,case 6 kg,6,kg,3,29.56
+RP-08876,2026-06-17,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,27.44
+RP-08876,2026-06-17,Riverbend Produce,lemons,case 100 each,100,each,3,44.69
+RP-08876,2026-06-17,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.81
+RP-08876,2026-06-17,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.57
+RP-08876,2026-06-17,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.36
+RP-08876,2026-06-17,Riverbend Produce,carrots,sack 10 kg,10,kg,1,22.54
+SB-06988,2026-06-17,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,4,16.77
+GD-05259,2026-06-18,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.52
+GD-05259,2026-06-18,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,3,38.41
+GD-05259,2026-06-18,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,26.57
+GD-05259,2026-06-18,Granary Dry Goods,olive oil,tin 5 l,5,l,4,55.06
+GD-05259,2026-06-18,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.61
+GD-05259,2026-06-18,Granary Dry Goods,burger buns,case 48 each,48,each,3,26.06
+GD-05259,2026-06-18,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,2,45.79
+GD-05259,2026-06-18,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,55.35
+GD-05259,2026-06-18,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,2,43.70
+NP-04825,2026-06-18,Northfield Provisions,ground beef,case 4 x 2.5 kg,10,kg,6,97.52
+NP-04825,2026-06-18,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,4,62.45
+NP-04825,2026-06-18,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,4,44.88
+HD-05488,2026-06-19,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,104.99
+HD-05488,2026-06-19,Hilltop Dairy,parmesan,piece 2 kg,2,kg,3,48.60
+HD-05488,2026-06-19,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,44.81
+HD-05488,2026-06-19,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,31.53
+HD-05488,2026-06-19,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,57.02
+HD-05488,2026-06-19,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,67.06
+LS-06441,2026-06-19,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,119.18
+LS-06441,2026-06-19,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,3,98.44
+RP-08877,2026-06-19,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,41.79
+RP-08877,2026-06-19,Riverbend Produce,onions,sack 10 kg,10,kg,1,16.16
+RP-08877,2026-06-19,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.93
+RP-08877,2026-06-19,Riverbend Produce,romaine,case 6 kg,6,kg,1,29.81
+RP-08877,2026-06-19,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,27.23
+RP-08877,2026-06-19,Riverbend Produce,lemons,case 100 each,100,each,2,44.65
+RP-08877,2026-06-19,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.99
+RP-08877,2026-06-19,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.54
+RP-08877,2026-06-19,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.04
+RP-08877,2026-06-19,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,15.05
+GD-05260,2026-06-22,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.41
+GD-05260,2026-06-22,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,1,38.71
+GD-05260,2026-06-22,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,26.35
+GD-05260,2026-06-22,Granary Dry Goods,olive oil,tin 5 l,5,l,1,53.50
+GD-05260,2026-06-22,Granary Dry Goods,burger buns,case 48 each,48,each,2,26.43
+GD-05260,2026-06-22,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,56.42
+RP-08878,2026-06-22,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,41.59
+RP-08878,2026-06-22,Riverbend Produce,garlic,bag 2 kg,2,kg,1,18.11
+RP-08878,2026-06-22,Riverbend Produce,romaine,case 6 kg,6,kg,1,28.77
+RP-08878,2026-06-22,Riverbend Produce,potatoes,sack 20 kg,20,kg,1,26.09
+RP-08878,2026-06-22,Riverbend Produce,lemons,"partial case, 75 each of case 100 each",75,each,1,33.54
+RP-08878,2026-06-22,Riverbend Produce,basil,box 0.5 kg,0.5,kg,1,12.90
+HD-05489,2026-06-23,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,106.76
+HD-05489,2026-06-23,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,48.27
+HD-05489,2026-06-23,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.79
+HD-05489,2026-06-23,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,1,31.67
+HD-05489,2026-06-23,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,58.25
+LS-06442,2026-06-23,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,121.69
+LS-06442,2026-06-23,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,102.35
+NP-04826,2026-06-23,Northfield Provisions,ground beef,case 4 x 2.5 kg,10,kg,1,96.38
+NP-04826,2026-06-23,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,2,61.59
+NP-04826,2026-06-23,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,1,44.47
+RP-08879,2026-06-24,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,41.64
+RP-08879,2026-06-24,Riverbend Produce,onions,sack 10 kg,10,kg,2,16.17
+RP-08879,2026-06-24,Riverbend Produce,garlic,bag 2 kg,2,kg,1,18.11
+RP-08879,2026-06-24,Riverbend Produce,romaine,case 6 kg,6,kg,2,28.91
+RP-08879,2026-06-24,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,26.58
+RP-08879,2026-06-24,Riverbend Produce,lemons,case 100 each,100,each,3,44.86
+RP-08879,2026-06-24,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.99
+RP-08879,2026-06-24,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.38
+RP-08879,2026-06-24,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.82
+RP-08879,2026-06-24,Riverbend Produce,carrots,sack 10 kg,10,kg,1,17.85
+RP-08879,2026-06-24,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,15.06
+SB-06989,2026-06-24,Summit Beverage Supply,coffee beans,bag 5 x 1 kg,5,kg,1,122.30
+SB-06989,2026-06-24,Summit Beverage Supply,tea leaves,bag 1 kg,1,kg,1,30.06
+SB-06989,2026-06-24,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,3,16.57
+GD-05261,2026-06-25,Granary Dry Goods,flour,"partial case, 12.5 kg of sack 25 kg",12.5,kg,1,13.79
+GD-05261,2026-06-25,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,4,38.86
+GD-05261,2026-06-25,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,26.80
+GD-05261,2026-06-25,Granary Dry Goods,olive oil,tin 5 l,5,l,4,53.47
+GD-05261,2026-06-25,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.59
+GD-05261,2026-06-25,Granary Dry Goods,burger buns,case 48 each,48,each,3,26.39
+GD-05261,2026-06-25,Granary Dry Goods,breadcrumbs,bag 2 kg,2,kg,1,9.08
+GD-05261,2026-06-25,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,2,46.71
+GD-05261,2026-06-25,Granary Dry Goods,sourdough loaf,"partial case, 6 each of crate 12 each",6,each,1,28.00
+GD-05261,2026-06-25,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,2,43.96
+NP-04827,2026-06-25,Northfield Provisions,ground beef,case 4 x 2.5 kg,10,kg,7,97.69
+NP-04827,2026-06-25,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,4,62.48
+NP-04827,2026-06-25,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,3,44.72
+HD-05490,2026-06-26,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,1,108.13
+HD-05490,2026-06-26,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,48.34
+HD-05490,2026-06-26,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.44
+HD-05490,2026-06-26,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,31.55
+HD-05490,2026-06-26,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,57.67
+HD-05490,2026-06-26,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,67.86
+LS-06443,2026-06-26,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,120.98
+LS-06443,2026-06-26,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,101.90
+RP-08880,2026-06-26,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,41.10
+RP-08880,2026-06-26,Riverbend Produce,onions,sack 10 kg,10,kg,1,16.18
+RP-08880,2026-06-26,Riverbend Produce,garlic,bag 2 kg,2,kg,1,18.01
+RP-08880,2026-06-26,Riverbend Produce,romaine,case 6 kg,6,kg,2,28.91
+RP-08880,2026-06-26,Riverbend Produce,potatoes,sack 20 kg,20,kg,3,26.44
+RP-08880,2026-06-26,Riverbend Produce,lemons,case 100 each,100,each,3,44.72
+RP-08880,2026-06-26,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.89
+RP-08880,2026-06-26,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.42
+RP-08880,2026-06-26,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.93
+GD-05262,2026-06-29,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.35
+GD-05262,2026-06-29,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,1,39.23
+GD-05262,2026-06-29,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,26.55
+GD-05262,2026-06-29,Granary Dry Goods,olive oil,tin 5 l,5,l,2,53.36
+GD-05262,2026-06-29,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.81
+GD-05262,2026-06-29,Granary Dry Goods,burger buns,case 48 each,48,each,2,26.44
+GD-05262,2026-06-29,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,46.48
+GD-05262,2026-06-29,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,56.78
+GD-05262,2026-06-29,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,44.37
+GD-05262,2026-06-29,Granary Dry Goods,black pepper,tub 0.5 kg,0.5,kg,1,11.05
+GD-05262,2026-06-29,Granary Dry Goods,salt,box 3 kg,3,kg,1,4.55
+RP-08881,2026-06-29,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.77
+RP-08881,2026-06-29,Riverbend Produce,romaine,case 6 kg,6,kg,1,28.99
+RP-08881,2026-06-29,Riverbend Produce,potatoes,"partial case, 15 kg of sack 20 kg",15,kg,1,19.24
+RP-08881,2026-06-29,Riverbend Produce,lemons,case 100 each,100,each,1,45.00
+RP-08881,2026-06-29,Riverbend Produce,basil,"partial case, 0.25 kg of box 0.5 kg",0.25,kg,1,6.53
+RP-08881,2026-06-29,Riverbend Produce,arugula,case 2 kg,2,kg,1,28.07
+RP-08881,2026-06-29,Riverbend Produce,chives,box 0.25 kg,0.25,kg,1,7.97
+RP-08881,2026-06-29,Riverbend Produce,parsley,box 0.5 kg,0.5,kg,1,6.02
+HD-05491,2026-06-30,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,105.01
+HD-05491,2026-06-30,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,49.47
+HD-05491,2026-06-30,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,46.66
+HD-05491,2026-06-30,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,3,32.10
+HD-05491,2026-06-30,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,57.20
+HD-05491,2026-06-30,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,66.18
+LS-06444,2026-06-30,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,4,120.86
+LS-06444,2026-06-30,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,100.95
+NP-04828,2026-06-30,Northfield Provisions,ground beef,case 4 x 2.5 kg,10,kg,1,97.22
+NP-04828,2026-06-30,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,1,62.44
+NP-04828,2026-06-30,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,1,43.93
+RP-08882,2026-07-01,Riverbend Produce,tomatoes,case 10 kg,10,kg,3,41.89
+RP-08882,2026-07-01,Riverbend Produce,onions,sack 10 kg,10,kg,2,16.61
+RP-08882,2026-07-01,Riverbend Produce,garlic,"partial case, 1.5 kg of bag 2 kg",1.5,kg,1,13.42
+RP-08882,2026-07-01,Riverbend Produce,romaine,case 6 kg,6,kg,3,28.93
+RP-08882,2026-07-01,Riverbend Produce,potatoes,sack 20 kg,20,kg,6,25.86
+RP-08882,2026-07-01,Riverbend Produce,lemons,case 100 each,100,each,4,44.85
+RP-08882,2026-07-01,Riverbend Produce,basil,box 0.5 kg,0.5,kg,5,12.91
+RP-08882,2026-07-01,Riverbend Produce,mushrooms,case 3 kg,3,kg,3,30.43
+RP-08882,2026-07-01,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.84
+RP-08882,2026-07-01,Riverbend Produce,carrots,sack 10 kg,10,kg,1,17.54
+RP-08882,2026-07-01,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,15.39
+SB-06990,2026-07-01,Summit Beverage Supply,coffee beans,bag 5 x 1 kg,5,kg,1,124.29
+SB-06990,2026-07-01,Summit Beverage Supply,tea leaves,bag 1 kg,1,kg,1,30.79
+SB-06990,2026-07-01,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,4,16.62
+GD-05263,2026-07-02,Granary Dry Goods,flour,sack 25 kg,25,kg,2,27.67
+GD-05263,2026-07-02,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,4,38.91
+GD-05263,2026-07-02,Granary Dry Goods,arborio rice,case 5 kg,5,kg,3,26.84
+GD-05263,2026-07-02,Granary Dry Goods,olive oil,tin 5 l,5,l,5,53.50
+GD-05263,2026-07-02,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.85
+GD-05263,2026-07-02,Granary Dry Goods,burger buns,case 48 each,48,each,4,26.76
+GD-05263,2026-07-02,Granary Dry Goods,breadcrumbs,bag 2 kg,2,kg,1,8.94
+GD-05263,2026-07-02,Granary Dry Goods,red wine vinegar,case 4 x 1 l,4,l,1,24.54
+GD-05263,2026-07-02,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,2,46.17
+GD-05263,2026-07-02,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,57.09
+GD-05263,2026-07-02,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,2,44.19
+NP-04829,2026-07-02,Northfield Provisions,ground beef,case 4 x 2.5 kg,10,kg,8,97.36
+NP-04829,2026-07-02,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,6,61.93
+NP-04829,2026-07-02,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,5,44.35
+HD-05492,2026-07-03,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,105.53
+HD-05492,2026-07-03,Hilltop Dairy,parmesan,piece 2 kg,2,kg,3,49.65
+HD-05492,2026-07-03,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,46.36
+HD-05492,2026-07-03,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,3,31.75
+HD-05492,2026-07-03,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,56.83
+HD-05492,2026-07-03,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,65.90
+LS-06445,2026-07-03,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,120.78
+LS-06445,2026-07-03,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,3,100.22
+RP-08883,2026-07-03,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,42.21
+RP-08883,2026-07-03,Riverbend Produce,onions,sack 10 kg,10,kg,1,16.64
+RP-08883,2026-07-03,Riverbend Produce,garlic,bag 2 kg,2,kg,2,18.01
+RP-08883,2026-07-03,Riverbend Produce,romaine,case 6 kg,6,kg,2,29.28
+RP-08883,2026-07-03,Riverbend Produce,potatoes,sack 20 kg,20,kg,2,25.58
+RP-08883,2026-07-03,Riverbend Produce,lemons,case 100 each,100,each,3,44.75
+RP-08883,2026-07-03,Riverbend Produce,basil,box 0.5 kg,0.5,kg,2,12.94
+RP-08883,2026-07-03,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,30.41
+RP-08883,2026-07-03,Riverbend Produce,arugula,case 2 kg,2,kg,1,28.05
+RP-08883,2026-07-03,Riverbend Produce,carrots,"partial case, 5 kg of sack 10 kg",5,kg,1,8.81
+RP-08883,2026-07-03,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,15.23
+GD-05264,2026-07-06,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,1,39.19
+GD-05264,2026-07-06,Granary Dry Goods,arborio rice,case 5 kg,5,kg,1,26.87
+GD-05264,2026-07-06,Granary Dry Goods,olive oil,tin 5 l,5,l,1,52.42
+GD-05264,2026-07-06,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,56.27
+GD-05264,2026-07-06,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,44.36
+RP-08884,2026-07-06,Riverbend Produce,potatoes,sack 20 kg,20,kg,1,25.74
+RP-08884,2026-07-06,Riverbend Produce,basil,box 0.5 kg,0.5,kg,1,13.01
+RP-08884,2026-07-06,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,29.82
+RP-08884,2026-07-06,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.42
+RP-08884,2026-07-06,Riverbend Produce,carrots,sack 10 kg,10,kg,1,17.74
+RP-08884,2026-07-06,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,15.30
+HD-05493,2026-07-07,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,1,103.00
+HD-05493,2026-07-07,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,50.55
+HD-05493,2026-07-07,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.56
+HD-05493,2026-07-07,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,31.79
+HD-05493,2026-07-07,Hilltop Dairy,eggs,"partial case, 11.25 dozen of case 15 dozen",11.25,dozen,1,42.66
+LS-06446,2026-07-07,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,2,122.25
+LS-06446,2026-07-07,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,1,98.90
+NP-04830,2026-07-07,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,1,44.30
+RP-08885,2026-07-08,Riverbend Produce,tomatoes,case 22 lb,22,lb,2,42.22
+RP-08885,2026-07-08,Riverbend Produce,onions,sack 10 kg,10,kg,2,16.62
+RP-08885,2026-07-08,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.65
+RP-08885,2026-07-08,Riverbend Produce,romaine,case 6 kg,6,kg,3,29.16
+RP-08885,2026-07-08,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,25.30
+RP-08885,2026-07-08,Riverbend Produce,lemons,case 100 each,100,each,3,45.05
+RP-08885,2026-07-08,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.98
+RP-08885,2026-07-08,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,30.33
+RP-08885,2026-07-08,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.22
+SB-06991,2026-07-08,Summit Beverage Supply,coffee beans,bag 5 x 1 kg,5,kg,1,123.15
+SB-06991,2026-07-08,Summit Beverage Supply,tea leaves,bag 1 kg,1,kg,1,31.42
+SB-06991,2026-07-08,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,3,16.69
+CM-05206,2026-07-09,Copperline Meats,ground beef,case 20 lb,20,lb,7,94.42
+GD-05265,2026-07-09,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.49
+GD-05265,2026-07-09,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,3,39.07
+GD-05265,2026-07-09,Granary Dry Goods,arborio rice,case 5 kg,5,kg,3,26.69
+GD-05265,2026-07-09,Granary Dry Goods,olive oil,tin 5 l,5,l,4,52.49
+GD-05265,2026-07-09,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.76
+GD-05265,2026-07-09,Granary Dry Goods,burger buns,case 48 each,48,each,4,26.68
+GD-05265,2026-07-09,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,2,45.77
+GD-05265,2026-07-09,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,56.08
+GD-05265,2026-07-09,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,44.39
+NP-04831,2026-07-09,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,4,60.65
+NP-04831,2026-07-09,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,3,44.50
+HD-05494,2026-07-10,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,103.09
+HD-05494,2026-07-10,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,49.77
+HD-05494,2026-07-10,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.68
+HD-05494,2026-07-10,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,32.20
+HD-05494,2026-07-10,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,57.46
+HD-05494,2026-07-10,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,66.09
+LS-06447,2026-07-10,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,2,121.57
+LS-06447,2026-07-10,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,97.94
+RP-08886,2026-07-10,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,42.36
+RP-08886,2026-07-10,Riverbend Produce,onions,sack 10 kg,10,kg,1,16.70
+RP-08886,2026-07-10,Riverbend Produce,garlic,"partial case, 1.5 kg of bag 2 kg",1.5,kg,1,13.15
+RP-08886,2026-07-10,Riverbend Produce,romaine,case 6 kg,6,kg,2,29.58
+RP-08886,2026-07-10,Riverbend Produce,potatoes,sack 20 kg,20,kg,3,25.66
+RP-08886,2026-07-10,Riverbend Produce,lemons,case 100 each,100,each,3,45.30
+RP-08886,2026-07-10,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.92
+RP-08886,2026-07-10,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,30.01
+RP-08886,2026-07-10,Riverbend Produce,carrots,sack 10 kg,10,kg,1,17.82
+RP-08886,2026-07-10,Riverbend Produce,cucumbers,"partial case, 2.5 kg of case 5 kg",2.5,kg,1,7.59
+GD-05266,2026-07-13,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.17
+GD-05266,2026-07-13,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,2,40.05
+GD-05266,2026-07-13,Granary Dry Goods,arborio rice,case 5 kg,5,kg,1,26.59
+GD-05266,2026-07-13,Granary Dry Goods,olive oil,tin 5 l,5,l,2,52.93
+GD-05266,2026-07-13,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.67
+GD-05266,2026-07-13,Granary Dry Goods,burger buns,case 48 each,48,each,2,26.68
+GD-05266,2026-07-13,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,45.70
+GD-05266,2026-07-13,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,44.09
+GD-05266,2026-07-13,Granary Dry Goods,black pepper,tub 0.5 kg,0.5,kg,1,11.31
+GD-05266,2026-07-13,Granary Dry Goods,salt,box 3 kg,3,kg,1,4.56
+RP-08887,2026-07-13,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,42.61
+RP-08887,2026-07-13,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.42
+RP-08887,2026-07-13,Riverbend Produce,potatoes,sack 20 kg,20,kg,1,25.35
+RP-08887,2026-07-13,Riverbend Produce,basil,box 0.5 kg,0.5,kg,1,12.81
+RP-08887,2026-07-13,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.02
+RP-08887,2026-07-13,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,15.26
+RP-08887,2026-07-13,Riverbend Produce,chives,box 0.25 kg,0.25,kg,1,8.38
+RP-08887,2026-07-13,Riverbend Produce,parsley,box 0.5 kg,0.5,kg,1,6.11
+CM-05207,2026-07-14,Copperline Meats,ground beef,case 20 lb,20,lb,2,95.40
+HD-05495,2026-07-14,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,1,102.94
+HD-05495,2026-07-14,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,49.90
+HD-05495,2026-07-14,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.35
+HD-05495,2026-07-14,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,32.34
+HD-05495,2026-07-14,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,67.11
+LS-06448,2026-07-14,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,123.05
+LS-06448,2026-07-14,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,97.60
+NP-04832,2026-07-14,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,1,60.58
+NP-04832,2026-07-14,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,1,44.12
+RP-08888,2026-07-15,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,42.60
+RP-08888,2026-07-15,Riverbend Produce,onions,sack 10 kg,10,kg,2,16.39
+RP-08888,2026-07-15,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.35
+RP-08888,2026-07-15,Riverbend Produce,romaine,case 6 kg,6,kg,3,29.71
+RP-08888,2026-07-15,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,25.38
+RP-08888,2026-07-15,Riverbend Produce,lemons,case 100 each,100,each,4,45.89
+RP-08888,2026-07-15,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.86
+RP-08888,2026-07-15,Riverbend Produce,mushrooms,case 3 kg,3,kg,3,29.79
+RP-08888,2026-07-15,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.27
+RP-08888,2026-07-15,Riverbend Produce,carrots,sack 10 kg,10,kg,1,17.97
+RP-08888,2026-07-15,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,15.25
+SB-06992,2026-07-15,Summit Beverage Supply,coffee beans,bag 5 x 1 kg,5,kg,1,123.58
+SB-06992,2026-07-15,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,3,16.86
+CM-05208,2026-07-16,Copperline Meats,ground beef,case 20 lb,20,lb,7,95.87
+GD-05267,2026-07-16,Granary Dry Goods,flour,"partial case, 12.5 kg of sack 25 kg",12.5,kg,1,13.79
+GD-05267,2026-07-16,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,3,39.43
+GD-05267,2026-07-16,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,26.53
+GD-05267,2026-07-16,Granary Dry Goods,olive oil,tin 5 l,5,l,3,53.50
+GD-05267,2026-07-16,Granary Dry Goods,sugar,"partial case, 7.5 kg of sack 10 kg",7.5,kg,1,8.73
+GD-05267,2026-07-16,Granary Dry Goods,burger buns,case 48 each,48,each,3,26.81
+GD-05267,2026-07-16,Granary Dry Goods,breadcrumbs,bag 2 kg,2,kg,1,8.99
+GD-05267,2026-07-16,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,46.50
+GD-05267,2026-07-16,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,57.28
+GD-05267,2026-07-16,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,2,43.96
+NP-04833,2026-07-16,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,5,61.03
+NP-04833,2026-07-16,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,4,44.43
+HD-05496,2026-07-17,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,102.08
+HD-05496,2026-07-17,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,49.89
+HD-05496,2026-07-17,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.87
+HD-05496,2026-07-17,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,31.96
+HD-05496,2026-07-17,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,55.29
+HD-05496,2026-07-17,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,67.08
+LS-06449,2026-07-17,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,123.16
+LS-06449,2026-07-17,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,99.16
+RP-08889,2026-07-17,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,42.44
+RP-08889,2026-07-17,Riverbend Produce,onions,sack 10 kg,10,kg,1,16.54
+RP-08889,2026-07-17,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.26
+RP-08889,2026-07-17,Riverbend Produce,romaine,case 6 kg,6,kg,2,29.52
+RP-08889,2026-07-17,Riverbend Produce,potatoes,sack 20 kg,20,kg,3,25.55
+RP-08889,2026-07-17,Riverbend Produce,lemons,case 100 each,100,each,2,46.51
+RP-08889,2026-07-17,Riverbend Produce,basil,box 0.5 kg,0.5,kg,2,12.96
+RP-08889,2026-07-17,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,29.90
+RP-08889,2026-07-17,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.32
+GD-05268,2026-07-20,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.56
+GD-05268,2026-07-20,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,1,40.06
+GD-05268,2026-07-20,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,26.95
+GD-05268,2026-07-20,Granary Dry Goods,olive oil,tin 5 l,5,l,2,52.84
+GD-05268,2026-07-20,Granary Dry Goods,burger buns,case 48 each,48,each,1,27.48
+GD-05268,2026-07-20,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,46.62
+GD-05268,2026-07-20,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,57.25
+RP-08890,2026-07-20,Riverbend Produce,potatoes,sack 20 kg,20,kg,1,24.81
+RP-08890,2026-07-20,Riverbend Produce,lemons,case 100 each,100,each,1,45.44
+RP-08890,2026-07-20,Riverbend Produce,basil,box 0.5 kg,0.5,kg,1,12.81
+RP-08890,2026-07-20,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,30.00
+CM-05209,2026-07-21,Copperline Meats,ground beef,case 20 lb,20,lb,1,98.44
+HD-05497,2026-07-21,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,1,100.67
+HD-05497,2026-07-21,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,49.40
+HD-05497,2026-07-21,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.14
+HD-05497,2026-07-21,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,31.73
+HD-05497,2026-07-21,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,54.93
+LS-06450,2026-07-21,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,122.45
+LS-06450,2026-07-21,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,100.36
+NP-04834,2026-07-21,Northfield Provisions,chicken breast,"partial case, 4 kg of case 4 x 2 kg",4,kg,1,30.27
+RP-08891,2026-07-22,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,42.67
+RP-08891,2026-07-22,Riverbend Produce,onions,sack 10 kg,10,kg,1,16.62
+RP-08891,2026-07-22,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.50
+RP-08891,2026-07-22,Riverbend Produce,romaine,case 6 kg,6,kg,3,29.57
+RP-08891,2026-07-22,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,25.02
+RP-08891,2026-07-22,Riverbend Produce,lemons,case 100 each,100,each,3,46.08
+RP-08891,2026-07-22,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.74
+RP-08891,2026-07-22,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,30.22
+RP-08891,2026-07-22,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.20
+RP-08891,2026-07-22,Riverbend Produce,carrots,sack 10 kg,10,kg,1,18.22
+RP-08891,2026-07-22,Riverbend Produce,cucumbers,"partial case, 2.5 kg of case 5 kg",2.5,kg,1,7.72
+SB-06993,2026-07-22,Summit Beverage Supply,tea leaves,bag 1 kg,1,kg,1,31.91
+SB-06993,2026-07-22,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,3,16.41
+CM-05210,2026-07-23,Copperline Meats,ground beef,case 20 lb,20,lb,7,97.92
+GD-05269,2026-07-23,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.17
+GD-05269,2026-07-23,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,3,40.30
+GD-05269,2026-07-23,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,27.19
+GD-05269,2026-07-23,Granary Dry Goods,olive oil,tin 5 l,5,l,4,53.34
+GD-05269,2026-07-23,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.78
+GD-05269,2026-07-23,Granary Dry Goods,burger buns,case 48 each,48,each,4,27.52
+GD-05269,2026-07-23,Granary Dry Goods,red wine vinegar,case 4 x 1 l,4,l,1,24.35
+GD-05269,2026-07-23,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,46.52
+GD-05269,2026-07-23,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,57.13
+GD-05269,2026-07-23,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,2,43.84
+NP-04835,2026-07-23,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,4,60.02
+NP-04835,2026-07-23,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,4,44.33
+HD-05498,2026-07-24,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,1,100.93
+HD-05498,2026-07-24,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,49.46
+HD-05498,2026-07-24,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.13
+HD-05498,2026-07-24,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,3,31.97
+HD-05498,2026-07-24,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,68.70
+LS-06451,2026-07-24,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,123.02
+LS-06451,2026-07-24,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,99.48
+RP-08892,2026-07-24,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,42.68
+RP-08892,2026-07-24,Riverbend Produce,onions,sack 10 kg,10,kg,1,16.53
+RP-08892,2026-07-24,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.31
+RP-08892,2026-07-24,Riverbend Produce,romaine,case 6 kg,6,kg,2,30.02
+RP-08892,2026-07-24,Riverbend Produce,potatoes,sack 20 kg,20,kg,3,25.26
+RP-08892,2026-07-24,Riverbend Produce,lemons,case 100 each,100,each,2,45.56
+RP-08892,2026-07-24,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.83
+RP-08892,2026-07-24,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,30.11
+RP-08892,2026-07-24,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.26
+RP-08892,2026-07-24,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,15.45
+GD-05270,2026-07-27,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.14
+GD-05270,2026-07-27,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,2,39.58
+GD-05270,2026-07-27,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,26.94
+GD-05270,2026-07-27,Granary Dry Goods,olive oil,tin 5 l,5,l,1,52.35
+GD-05270,2026-07-27,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.84
+GD-05270,2026-07-27,Granary Dry Goods,burger buns,case 48 each,48,each,1,27.88
+GD-05270,2026-07-27,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,46.61
+GD-05270,2026-07-27,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,43.94
+GD-05270,2026-07-27,Granary Dry Goods,black pepper,tub 0.5 kg,0.5,kg,1,11.44
+GD-05270,2026-07-27,Granary Dry Goods,salt,box 3 kg,3,kg,1,4.48
+RP-08893,2026-07-27,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,42.89
+RP-08893,2026-07-27,Riverbend Produce,onions,sack 10 kg,10,kg,1,16.77
+RP-08893,2026-07-27,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.31
+RP-08893,2026-07-27,Riverbend Produce,potatoes,sack 20 kg,20,kg,1,25.06
+RP-08893,2026-07-27,Riverbend Produce,lemons,case 100 each,100,each,1,46.49
+RP-08893,2026-07-27,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,30.99
+RP-08893,2026-07-27,Riverbend Produce,chives,box 0.25 kg,0.25,kg,1,8.33
+RP-08893,2026-07-27,Riverbend Produce,parsley,box 0.5 kg,0.5,kg,1,6.16
+CM-05211,2026-07-28,Copperline Meats,ground beef,case 20 lb,20,lb,1,101.76
+HD-05499,2026-07-28,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,99.99
+HD-05499,2026-07-28,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,49.74
+HD-05499,2026-07-28,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.36
+HD-05499,2026-07-28,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,33.08
+HD-05499,2026-07-28,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,55.22
+HD-05499,2026-07-28,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,68.00
+LS-06452,2026-07-28,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,2,122.17
+LS-06452,2026-07-28,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,100.79
+NP-04836,2026-07-28,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,1,60.90
+NP-04836,2026-07-28,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,1,44.20
+RP-08894,2026-07-29,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,42.66
+RP-08894,2026-07-29,Riverbend Produce,onions,sack 10 kg,10,kg,1,16.54
+RP-08894,2026-07-29,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.58
+RP-08894,2026-07-29,Riverbend Produce,romaine,case 6 kg,6,kg,3,29.44
+RP-08894,2026-07-29,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,24.99
+RP-08894,2026-07-29,Riverbend Produce,lemons,case 100 each,100,each,3,46.11
+RP-08894,2026-07-29,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.55
+RP-08894,2026-07-29,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,30.39
+RP-08894,2026-07-29,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.58
+RP-08894,2026-07-29,Riverbend Produce,carrots,sack 10 kg,10,kg,1,17.91
+RP-08894,2026-07-29,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,15.36
+SB-06994,2026-07-29,Summit Beverage Supply,coffee beans,case 11 lb,11,lb,1,123.21
+SB-06994,2026-07-29,Summit Beverage Supply,tea leaves,bag 1 kg,1,kg,1,32.15
+SB-06994,2026-07-29,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,3,16.10
+CM-05212,2026-07-30,Copperline Meats,ground beef,case 20 lb,20,lb,7,101.61
+GD-05271,2026-07-30,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.42
+GD-05271,2026-07-30,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,3,39.54
+GD-05271,2026-07-30,Granary Dry Goods,arborio rice,case 5 kg,5,kg,3,26.97
+GD-05271,2026-07-30,Granary Dry Goods,olive oil,tin 5 l,5,l,4,52.57
+GD-05271,2026-07-30,Granary Dry Goods,burger buns,case 48 each,48,each,4,27.90
+GD-05271,2026-07-30,Granary Dry Goods,breadcrumbs,bag 2 kg,2,kg,1,9.48
+GD-05271,2026-07-30,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,46.47
+GD-05271,2026-07-30,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,2,57.28
+GD-05271,2026-07-30,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,2,43.76
+NP-04837,2026-07-30,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,4,60.01
+NP-04837,2026-07-30,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,3,44.24
+HD-05500,2026-07-31,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,1,100.51
+HD-05500,2026-07-31,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,50.11
+HD-05500,2026-07-31,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.56
+HD-05500,2026-07-31,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,32.98
+HD-05500,2026-07-31,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,55.65
+HD-05500,2026-07-31,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,68.31
+LS-06453,2026-07-31,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,121.44
+LS-06453,2026-07-31,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,101.62
+RP-08895,2026-07-31,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,43.17
+RP-08895,2026-07-31,Riverbend Produce,onions,sack 10 kg,10,kg,2,16.47
+RP-08895,2026-07-31,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.50
+RP-08895,2026-07-31,Riverbend Produce,romaine,case 6 kg,6,kg,2,29.50
+RP-08895,2026-07-31,Riverbend Produce,potatoes,sack 20 kg,20,kg,3,25.16
+RP-08895,2026-07-31,Riverbend Produce,lemons,case 100 each,100,each,2,45.70
+RP-08895,2026-07-31,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,16.60
+RP-08895,2026-07-31,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,30.39
+RP-08895,2026-07-31,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.78
+RP-08895,2026-07-31,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,15.33
+GD-05272,2026-08-03,Granary Dry Goods,pappardelle,"partial case, 4.5 kg of case 6 x 1 kg",4.5,kg,1,29.77
+GD-05272,2026-08-03,Granary Dry Goods,arborio rice,case 5 kg,5,kg,1,27.39
+GD-05272,2026-08-03,Granary Dry Goods,olive oil,tin 5 l,5,l,2,51.33
+GD-05272,2026-08-03,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.93
+GD-05272,2026-08-03,Granary Dry Goods,burger buns,case 48 each,48,each,1,27.59
+GD-05272,2026-08-03,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,47.05
+RP-08896,2026-08-03,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,42.96
+RP-08896,2026-08-03,Riverbend Produce,romaine,case 6 kg,6,kg,1,29.63
+RP-08896,2026-08-03,Riverbend Produce,potatoes,sack 20 kg,20,kg,1,25.33
+RP-08896,2026-08-03,Riverbend Produce,lemons,case 100 each,100,each,1,45.94
+RP-08896,2026-08-03,Riverbend Produce,arugula,"partial case, 1.5 kg of case 2 kg",1.5,kg,1,20.47
+RP-08896,2026-08-03,Riverbend Produce,carrots,sack 10 kg,10,kg,1,17.75
+CM-05213,2026-08-04,Copperline Meats,ground beef,case 20 lb,20,lb,2,104.71
+HD-05501,2026-08-04,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,99.25
+HD-05501,2026-08-04,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,50.14
+HD-05501,2026-08-04,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.83
+HD-05501,2026-08-04,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,33.21
+HD-05501,2026-08-04,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,54.64
+LS-06454,2026-08-04,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,4,125.04
+LS-06454,2026-08-04,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,1,101.75
+NP-04838,2026-08-04,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,1,60.98
+NP-04838,2026-08-04,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,1,43.72
+RP-08897,2026-08-05,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,43.25
+RP-08897,2026-08-05,Riverbend Produce,onions,sack 10 kg,10,kg,1,16.86
+RP-08897,2026-08-05,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.61
+RP-08897,2026-08-05,Riverbend Produce,romaine,case 6 kg,6,kg,2,29.63
+RP-08897,2026-08-05,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,25.12
+RP-08897,2026-08-05,Riverbend Produce,lemons,case 100 each,100,each,3,45.88
+RP-08897,2026-08-05,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.70
+RP-08897,2026-08-05,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,30.37
+RP-08897,2026-08-05,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.28
+RP-08897,2026-08-05,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,14.86
+SB-06995,2026-08-05,Summit Beverage Supply,coffee beans,bag 5 x 1 kg,5,kg,1,124.63
+SB-06995,2026-08-05,Summit Beverage Supply,tea leaves,bag 1 kg,1,kg,1,31.71
+SB-06995,2026-08-05,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,3,16.44
+CM-05214,2026-08-06,Copperline Meats,ground beef,case 20 lb,20,lb,7,104.45
+GD-05273,2026-08-06,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.70
+GD-05273,2026-08-06,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,4,40.27
+GD-05273,2026-08-06,Granary Dry Goods,arborio rice,case 5 kg,5,kg,3,27.57
+GD-05273,2026-08-06,Granary Dry Goods,olive oil,tin 5 l,5,l,3,51.65
+GD-05273,2026-08-06,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.97
+GD-05273,2026-08-06,Granary Dry Goods,burger buns,case 48 each,48,each,4,27.78
+GD-05273,2026-08-06,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,47.24
+GD-05273,2026-08-06,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,55.67
+GD-05273,2026-08-06,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,2,44.56
+NP-04839,2026-08-06,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,5,60.86
+NP-04839,2026-08-06,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,4,44.14
+HD-05502,2026-08-07,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,1,98.17
+HD-05502,2026-08-07,Hilltop Dairy,parmesan,piece 2 kg,2,kg,3,50.24
+HD-05502,2026-08-07,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.28
+HD-05502,2026-08-07,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,32.94
+HD-05502,2026-08-07,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,68.25
+LS-06455,2026-08-07,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,123.98
+LS-06455,2026-08-07,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,102.12
+RP-08898,2026-08-07,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,42.82
+RP-08898,2026-08-07,Riverbend Produce,onions,sack 10 kg,10,kg,1,16.76
+RP-08898,2026-08-07,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.80
+RP-08898,2026-08-07,Riverbend Produce,romaine,case 6 kg,6,kg,2,29.68
+RP-08898,2026-08-07,Riverbend Produce,potatoes,sack 20 kg,20,kg,3,25.09
+RP-08898,2026-08-07,Riverbend Produce,lemons,case 100 each,100,each,3,45.91
+RP-08898,2026-08-07,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.60
+RP-08898,2026-08-07,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,30.41
+RP-08898,2026-08-07,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.39
+RP-08898,2026-08-07,Riverbend Produce,carrots,sack 10 kg,10,kg,1,17.84
+GD-05274,2026-08-10,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.22
+GD-05274,2026-08-10,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,1,40.95
+GD-05274,2026-08-10,Granary Dry Goods,arborio rice,case 5 kg,5,kg,1,27.55
+GD-05274,2026-08-10,Granary Dry Goods,olive oil,tin 5 l,5,l,2,51.65
+GD-05274,2026-08-10,Granary Dry Goods,burger buns,case 48 each,48,each,1,28.20
+GD-05274,2026-08-10,Granary Dry Goods,breadcrumbs,"partial case, 1 kg of bag 2 kg",1,kg,1,4.72
+GD-05274,2026-08-10,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,47.88
+GD-05274,2026-08-10,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,56.00
+GD-05274,2026-08-10,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,45.23
+GD-05274,2026-08-10,Granary Dry Goods,black pepper,tub 0.5 kg,0.5,kg,1,11.67
+GD-05274,2026-08-10,Granary Dry Goods,salt,box 3 kg,3,kg,1,4.52
+RP-08899,2026-08-10,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,43.66
+RP-08899,2026-08-10,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.02
+RP-08899,2026-08-10,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.99
+RP-08899,2026-08-10,Riverbend Produce,romaine,case 6 kg,6,kg,1,30.01
+RP-08899,2026-08-10,Riverbend Produce,potatoes,sack 20 kg,20,kg,1,25.01
+RP-08899,2026-08-10,Riverbend Produce,lemons,case 100 each,100,each,1,46.83
+RP-08899,2026-08-10,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,30.43
+RP-08899,2026-08-10,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.10
+RP-08899,2026-08-10,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,15.05
+RP-08899,2026-08-10,Riverbend Produce,chives,box 0.25 kg,0.25,kg,1,8.17
+RP-08899,2026-08-10,Riverbend Produce,parsley,box 0.5 kg,0.5,kg,1,6.30
+CM-05215,2026-08-11,Copperline Meats,ground beef,case 20 lb,20,lb,1,107.12
+HD-05503,2026-08-11,Hilltop Dairy,mozzarella,"partial case, 5 kg of case 4 x 2.5 kg",5,kg,1,48.01
+HD-05503,2026-08-11,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,50.36
+HD-05503,2026-08-11,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,44.68
+HD-05503-R,2026-08-11,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,1O5.00
+HD-05503,2026-08-11,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,3,32.60
+HD-05503,2026-08-11,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,54.01
+LS-06456,2026-08-11,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,4,121.10
+LS-06456,2026-08-11,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,101.81
+NP-04840,2026-08-11,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,1,61.32
+RP-08900,2026-08-12,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,43.64
+RP-08900,2026-08-12,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.10
+RP-08900,2026-08-12,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.82
+RP-08900,2026-08-12,Riverbend Produce,romaine,case 6 kg,6,kg,3,30.35
+RP-08900,2026-08-12,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,24.76
+RP-08900,2026-08-12,Riverbend Produce,lemons,case 100 each,100,each,3,46.52
+RP-08900,2026-08-12,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.51
+RP-08900,2026-08-12,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,30.77
+RP-08900,2026-08-12,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.05
+RP-08900,2026-08-12,Riverbend Produce,carrots,sack 10 kg,10,kg,1,18.01
+SB-06996,2026-08-12,Summit Beverage Supply,coffee beans,bag 5 x 1 kg,5,kg,1,123.54
+SB-06996,2026-08-12,Summit Beverage Supply,tea leaves,bag 1 kg,1,kg,1,31.01
+SB-06996,2026-08-12,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,4,15.99
+CM-05216,2026-08-13,Copperline Meats,ground beef,case 20 lb,20,lb,8,108.10
+GD-05275,2026-08-13,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.22
+GD-05275,2026-08-13,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,3,40.50
+GD-05275,2026-08-13,Granary Dry Goods,arborio rice,case 5 kg,5,kg,3,27.53
+GD-05275,2026-08-13,Granary Dry Goods,olive oil,tin 5 l,5,l,4,51.77
+GD-05275,2026-08-13,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.91
+GD-05275,2026-08-13,Granary Dry Goods,burger buns,case 48 each,48,each,3,28.35
+GD-05275,2026-08-13,Granary Dry Goods,breadcrumbs,bag 2 kg,2,kg,1,9.37
+GD-05275,2026-08-13,Granary Dry Goods,red wine vinegar,case 4 x 1 l,4,l,1,24.48
+GD-05275,2026-08-13,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,2,47.38
+GD-05275,2026-08-13,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,55.30
+GD-05275,2026-08-13,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,45.01
+NP-04841,2026-08-13,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,4,61.48
+NP-04841,2026-08-13,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,4,44.05
+HD-05504,2026-08-14,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,96.53
+HD-05504,2026-08-14,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,50.64
+HD-05504,2026-08-14,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.05
+HD-05504,2026-08-14,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,3,32.64
+HD-05504,2026-08-14,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,54.79
+HD-05504,2026-08-14,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,68.70
+LS-06457,2026-08-14,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,121.67
+LS-06457,2026-08-14,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,3,101.74
+RP-08901,2026-08-14,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,43.77
+RP-08901,2026-08-14,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.31
+RP-08901,2026-08-14,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.83
+RP-08901,2026-08-14,Riverbend Produce,romaine,case 6 kg,6,kg,1,30.04
+RP-08901,2026-08-14,Riverbend Produce,potatoes,sack 20 kg,20,kg,3,24.77
+RP-08901,2026-08-14,Riverbend Produce,lemons,case 100 each,100,each,3,46.18
+RP-08901,2026-08-14,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.47
+RP-08901,2026-08-14,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,30.83
+RP-08901,2026-08-14,Riverbend Produce,arugula,case 2 kg,2,kg,1,26.89
+RP-08901,2026-08-14,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,14.99
+GD-05276,2026-08-17,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.27
+GD-05276,2026-08-17,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,3,40.99
+GD-05276,2026-08-17,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,27.21
+GD-05276,2026-08-17,Granary Dry Goods,olive oil,tin 5 l,5,l,2,50.61
+GD-05276,2026-08-17,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.98
+GD-05276,2026-08-17,Granary Dry Goods,burger buns,case 48 each,48,each,1,28.22
+GD-05276,2026-08-17,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,48.22
+GD-05276,2026-08-17,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,56.69
+GD-05276,2026-08-17,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,43.42
+RP-08902,2026-08-17,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,43.35
+RP-08902,2026-08-17,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.44
+RP-08902,2026-08-17,Riverbend Produce,romaine,case 6 kg,6,kg,1,30.55
+RP-08902,2026-08-17,Riverbend Produce,potatoes,sack 20 kg,20,kg,1,24.96
+RP-08902,2026-08-17,Riverbend Produce,lemons,"partial case, 50 each of case 100 each",50,each,1,23.75
+RP-08902,2026-08-17,Riverbend Produce,basil,box 0.5 kg,0.5,kg,1,12.46
+RP-08902,2026-08-17,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,30.20
+CM-05217,2026-08-18,Copperline Meats,ground beef,case 20 lb,20,lb,1,109.38
+HD-05505,2026-08-18,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,98.69
+HD-05505,2026-08-18,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,51.27
+HD-05505,2026-08-18,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.53
+HD-05505,2026-08-18,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,33.40
+HD-05505,2026-08-18,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,54.18
+HD-05505,2026-08-18,Hilltop Dairy,cheddar,"partial case, 3.75 kg of case 2 x 2.5 kg",3.75,kg,1,51.18
+LS-06458,2026-08-18,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,4,122.18
+LS-06458,2026-08-18,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,1,100.50
+NP-04842,2026-08-18,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,1,63.48
+NP-04842,2026-08-18,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,1,44.21
+LS-06458,2026-08-18,Lakeshore Seafood,romain,box 5 x 1 kg,5,kg,1,100.50
+RP-08903,2026-08-19,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,43.60
+RP-08903,2026-08-19,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.35
+RP-08903,2026-08-19,Riverbend Produce,garlic,bag 2 kg,2,kg,2,18.24
+RP-08903,2026-08-19,Riverbend Produce,romaine,case 6 kg,6,kg,2,30.61
+RP-08903,2026-08-19,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,24.68
+RP-08903,2026-08-19,Riverbend Produce,lemons,case 100 each,100,each,3,47.24
+RP-08903,2026-08-19,Riverbend Produce,basil,box 0.5 kg,0.5,kg,4,12.46
+RP-08903,2026-08-19,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,30.21
+RP-08903,2026-08-19,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.59
+RP-08903,2026-08-19,Riverbend Produce,carrots,sack 10 kg,10,kg,1,18.12
+RP-08903,2026-08-19,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,14.82
+SB-06997,2026-08-19,Summit Beverage Supply,coffee beans,bag 5 x 1 kg,5,kg,1,123.20
+SB-06997,2026-08-19,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,3,15.91
+CM-05218,2026-08-20,Copperline Meats,ground beef,case 20 lb,20,lb,7,110.38
+GD-05277,2026-08-20,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.56
+GD-05277,2026-08-20,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,3,40.48
+GD-05277,2026-08-20,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,27.39
+GD-05277,2026-08-20,Granary Dry Goods,olive oil,tin 5 l,5,l,4,50.15
+GD-05277,2026-08-20,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,11.95
+GD-05277,2026-08-20,Granary Dry Goods,burger buns,case 48 each,48,each,3,28.62
+GD-05277,2026-08-20,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,2,48.84
+GD-05277,2026-08-20,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,57.18
+GD-05277,2026-08-20,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,2,43.53
+NP-04843,2026-08-20,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,5,63.53
+NP-04843,2026-08-20,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,4,43.82
+HD-05506,2026-08-21,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,1,99.07
+HD-05506,2026-08-21,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,51.13
+HD-05506,2026-08-21,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.86
+HD-05506,2026-08-21,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,32.88
+HD-05506,2026-08-21,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,54.14
+HD-05506,2026-08-21,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,67.92
+LS-06459,2026-08-21,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,124.20
+LS-06459,2026-08-21,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,3,101.23
+RP-08904,2026-08-21,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,43.58
+RP-08904,2026-08-21,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.44
+RP-08904,2026-08-21,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.91
+RP-08904,2026-08-21,Riverbend Produce,romaine,case 6 kg,6,kg,2,30.54
+RP-08904,2026-08-21,Riverbend Produce,potatoes,sack 20 kg,20,kg,3,24.80
+RP-08904,2026-08-21,Riverbend Produce,lemons,case 100 each,100,each,3,47.33
+RP-08904,2026-08-21,Riverbend Produce,basil,box 0.5 kg,0.5,kg,2,12.49
+RP-08904,2026-08-21,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,30.32
+RP-08904,2026-08-21,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.92
+RP-08904,2026-08-21,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,14.76
+GD-05278,2026-08-24,Granary Dry Goods,flour,"partial case, 18.75 kg of sack 25 kg",18.75,kg,1,19.83
+GD-05278,2026-08-24,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,1,40.43
+GD-05278,2026-08-24,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,27.89
+GD-05278,2026-08-24,Granary Dry Goods,olive oil,tin 5 l,5,l,1,50.93
+GD-05278,2026-08-24,Granary Dry Goods,burger buns,case 48 each,48,each,2,28.74
+GD-05278,2026-08-24,Granary Dry Goods,breadcrumbs,bag 2 kg,2,kg,1,9.55
+GD-05278,2026-08-24,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,43.78
+GD-05278,2026-08-24,Granary Dry Goods,black pepper,tub 0.5 kg,0.5,kg,1,11.52
+GD-05278,2026-08-24,Granary Dry Goods,salt,box 3 kg,3,kg,1,4.65
+RP-08905,2026-08-24,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,44.30
+RP-08905,2026-08-24,Riverbend Produce,potatoes,sack 20 kg,20,kg,1,24.81
+RP-08905,2026-08-24,Riverbend Produce,lemons,case 100 each,100,each,1,46.75
+RP-08905,2026-08-24,Riverbend Produce,basil,box 0.5 kg,0.5,kg,1,12.22
+RP-08905,2026-08-24,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,29.92
+RP-08905,2026-08-24,Riverbend Produce,arugula,"partial case, 1.5 kg of case 2 kg",1.5,kg,1,20.30
+RP-08905,2026-08-24,Riverbend Produce,chives,box 0.25 kg,0.25,kg,1,8.24
+RP-08905,2026-08-24,Riverbend Produce,parsley,box 0.5 kg,0.5,kg,1,6.14
+CM-05219,2026-08-25,Copperline Meats,ground beef,"partial case, 15 lb of case 20 lb",15,lb,1,83.90
+HD-05507,2026-08-25,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,98.50
+HD-05507,2026-08-25,Hilltop Dairy,parmesan,piece 2 kg,2,kg,3,51.77
+HD-05507,2026-08-25,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.10
+HD-05507,2026-08-25,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,32.52
+HD-05507,2026-08-25,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,70.10
+LS-06460,2026-08-25,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,2,123.74
+LS-06460,2026-08-25,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,1,100.84
+NP-04844,2026-08-25,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,1,42.10
+RP-08906,2026-08-26,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,44.20
+RP-08906,2026-08-26,Riverbend Produce,onions,sack 10 kg,10,kg,2,17.24
+RP-08906,2026-08-26,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.94
+RP-08906,2026-08-26,Riverbend Produce,romaine,case 6 kg,6,kg,2,30.57
+RP-08906,2026-08-26,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,25.00
+RP-08906,2026-08-26,Riverbend Produce,lemons,case 100 each,100,each,3,47.06
+RP-08906,2026-08-26,Riverbend Produce,basil,box 0.5 kg,0.5,kg,4,12.31
+RP-08906,2026-08-26,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,30.03
+RP-08906,2026-08-26,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.30
+RP-08906,2026-08-26,Riverbend Produce,carrots,sack 10 kg,10,kg,1,18.33
+SB-06998,2026-08-26,Summit Beverage Supply,tea leaves,bag 1 kg,1,kg,1,32.25
+SB-06998,2026-08-26,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,4,16.02
+CM-05220,2026-08-27,Copperline Meats,ground beef,case 20 lb,20,lb,8,112.86
+GD-05279,2026-08-27,Granary Dry Goods,flour,sack 25 kg,25,kg,1,26.64
+GD-05279,2026-08-27,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,3,39.89
+GD-05279,2026-08-27,Granary Dry Goods,arborio rice,case 5 kg,5,kg,3,27.77
+GD-05279,2026-08-27,Granary Dry Goods,olive oil,tin 5 l,5,l,4,51.02
+GD-05279,2026-08-27,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,12.26
+GD-05279,2026-08-27,Granary Dry Goods,burger buns,case 48 each,48,each,4,28.39
+GD-05279,2026-08-27,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,2,48.33
+GD-05279,2026-08-27,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,57.68
+GD-05279,2026-08-27,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,43.29
+NP-04845,2026-08-27,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,5,64.54
+NP-04845,2026-08-27,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,3,42.31
+HD-05508,2026-08-28,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,1,98.87
+HD-05508,2026-08-28,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,51.89
+HD-05508,2026-08-28,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.82
+HD-05508,2026-08-28,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,3,32.53
+HD-05508,2026-08-28,Hilltop Dairy,eggs,"partial case, 7.5 dozen of case 15 dozen",7.5,dozen,1,27.12
+LS-06461,2026-08-28,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,124.74
+LS-06461,2026-08-28,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,100.18
+RP-08907,2026-08-28,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,44.31
+RP-08907,2026-08-28,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.42
+RP-08907,2026-08-28,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.94
+RP-08907,2026-08-28,Riverbend Produce,romaine,case 6 kg,6,kg,2,30.66
+RP-08907,2026-08-28,Riverbend Produce,potatoes,sack 20 kg,20,kg,3,24.60
+RP-08907,2026-08-28,Riverbend Produce,lemons,case 100 each,100,each,3,47.54
+RP-08907,2026-08-28,Riverbend Produce,basil,box 0.5 kg,0.5,kg,2,12.22
+RP-08907,2026-08-28,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.97
+RP-08907,2026-08-28,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.33
+RP-08907,2026-08-28,Riverbend Produce,carrots,sack 10 kg,10,kg,1,18.24
+RP-08907,2026-08-28,Riverbend Produce,cucumbers,case 5 kg,5,kg,1,14.94
+GD-05280,2026-08-31,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.15
+GD-05280,2026-08-31,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,1,40.18
+GD-05280,2026-08-31,Granary Dry Goods,arborio rice,case 5 kg,5,kg,1,26.89
+GD-05280,2026-08-31,Granary Dry Goods,olive oil,tin 5 l,5,l,2,51.06
+GD-05280,2026-08-31,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,12.45
+GD-05280,2026-08-31,Granary Dry Goods,burger buns,case 48 each,48,each,1,28.83
+GD-05280,2026-08-31,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,58.00
+GD-05280,2026-08-31,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,43.15
+RP-08908,2026-08-31,Riverbend Produce,romaine,case 6 kg,6,kg,1,31.09
+RP-08908,2026-08-31,Riverbend Produce,potatoes,sack 20 kg,20,kg,2,24.86
+RP-08908,2026-08-31,Riverbend Produce,lemons,case 100 each,100,each,1,47.16
+RP-08908,2026-08-31,Riverbend Produce,basil,box 0.5 kg,0.5,kg,1,12.60
+RP-08908,2026-08-31,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,29.86
+CM-05221,2026-09-01,Copperline Meats,ground beef,case 20 lb,20,lb,1,114.19
+HD-05509,2026-09-01,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,98.48
+HD-05509,2026-09-01,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,52.03
+HD-05509,2026-09-01,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.43
+HD-05509,2026-09-01,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,32.98
+HD-05509,2026-09-01,Hilltop Dairy,eggs,case 15 dozen,15,dozen,2,53.46
+HD-05509,2026-09-01,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,68.49
+LS-06462,2026-09-01,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,124.44
+LS-06462,2026-09-01,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,100.89
+NP-04846,2026-09-01,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,1,63.69
+NP-04846,2026-09-01,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,1,41.43
+RP-08909,2026-09-02,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,46.21
+RP-08909,2026-09-02,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.29
+RP-08909,2026-09-02,Riverbend Produce,garlic,bag 2 kg,2,kg,2,18.00
+RP-08909,2026-09-02,Riverbend Produce,romaine,case 6 kg,6,kg,2,31.30
+RP-08909,2026-09-02,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,24.84
+RP-08909,2026-09-02,Riverbend Produce,lemons,case 100 each,100,each,3,47.22
+RP-08909,2026-09-02,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.49
+RP-08909,2026-09-02,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.73
+RP-08909,2026-09-02,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.11
+SB-06999,2026-09-02,Summit Beverage Supply,coffee beans,bag 5 x 1 kg,5,kg,1,123.52
+SB-06999,2026-09-02,Summit Beverage Supply,tea leaves,bag 1 kg,1,kg,1,32.09
+SB-06999,2026-09-02,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,4,16.17
+CM-05222,2026-09-03,Copperline Meats,ground beef,case 20 lb,20,lb,8,114.17
+GD-05281,2026-09-03,Granary Dry Goods,flour,sack 25 kg,25,kg,1,27.14
+GD-05281,2026-09-03,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,4,40.61
+GD-05281,2026-09-03,Granary Dry Goods,arborio rice,case 5 kg,5,kg,3,27.23
+GD-05281,2026-09-03,Granary Dry Goods,olive oil,tin 5 l,5,l,4,50.40
+GD-05281,2026-09-03,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,12.49
+GD-05281,2026-09-03,Granary Dry Goods,burger buns,case 48 each,48,each,4,29.07
+GD-05281,2026-09-03,Granary Dry Goods,breadcrumbs,bag 2 kg,2,kg,1,9.42
+GD-05281,2026-09-03,Granary Dry Goods,red wine vinegar,case 4 x 1 l,4,l,1,24.56
+GD-05281,2026-09-03,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,2,48.76
+GD-05281,2026-09-03,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,57.54
+GD-05281,2026-09-03,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,2,42.98
+NP-04847,2026-09-03,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,4,64.68
+NP-04847,2026-09-03,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,4,42.11
+HD-05510,2026-09-04,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,1,99.13
+HD-05510,2026-09-04,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,1,99.13
+HD-05510,2026-09-04,Hilltop Dairy,parmesan,piece 2 kg,2,kg,3,52.00
+HD-05510,2026-09-04,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.11
+HD-05510,2026-09-04,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,32.87
+HD-05510,2026-09-04,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,69.35
+LS-06463,2026-09-04,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,123.35
+LS-06463,2026-09-04,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,100.88
+RP-08910,2026-09-04,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,45.70
+RP-08910,2026-09-04,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.38
+RP-08910,2026-09-04,Riverbend Produce,garlic,bag 2 kg,2,kg,1,18.09
+RP-08910,2026-09-04,Riverbend Produce,romaine,case 6 kg,6,kg,2,30.93
+RP-08910,2026-09-04,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,25.28
+RP-08910,2026-09-04,Riverbend Produce,lemons,case 100 each,100,each,3,46.95
+RP-08910,2026-09-04,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.59
+RP-08910,2026-09-04,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,29.90
+RP-08910,2026-09-04,Riverbend Produce,arugula,case 2 kg,2,kg,2,27.01
+RP-08910,2026-09-04,Riverbend Produce,carrots,sack 10 kg,10,kg,1,18.49
+GD-05282,2026-09-07,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,1,41.36
+GD-05282,2026-09-07,Granary Dry Goods,arborio rice,case 5 kg,5,kg,1,26.91
+GD-05282,2026-09-07,Granary Dry Goods,olive oil,tin 5 l,5,l,1,50.79
+GD-05282,2026-09-07,Granary Dry Goods,burger buns,case 48 each,48,each,1,29.67
+GD-05282,2026-09-07,Granary Dry Goods,dark chocolate,"partial case, 1.25 kg of box 2.5 kg",1.25,kg,1,24.11
+GD-05282,2026-09-07,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,43.56
+GD-05282,2026-09-07,Granary Dry Goods,black pepper,tub 0.5 kg,0.5,kg,1,11.55
+GD-05282,2026-09-07,Granary Dry Goods,salt,box 3 kg,3,kg,1,4.57
+RP-08911,2026-09-07,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.66
+RP-08911,2026-09-07,Riverbend Produce,romaine,case 6 kg,6,kg,1,30.71
+RP-08911,2026-09-07,Riverbend Produce,potatoes,sack 20 kg,20,kg,1,24.73
+RP-08911,2026-09-07,Riverbend Produce,lemons,case 100 each,100,each,1,47.51
+RP-08911,2026-09-07,Riverbend Produce,basil,box 0.5 kg,0.5,kg,1,12.58
+RP-08911,2026-09-07,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,29.11
+RP-08911,2026-09-07,Riverbend Produce,chives,box 0.25 kg,0.25,kg,1,8.34
+RP-08911,2026-09-07,Riverbend Produce,parsley,box 0.5 kg,0.5,kg,1,6.10
+CM-05223,2026-09-08,Copperline Meats,ground beef,case 20 lb,20,lb,2,117.27
+HD-05511,2026-09-08,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,1,97.41
+HD-05511,2026-09-08,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,52.95
+HD-05511,2026-09-08,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,46.08
+HD-05511,2026-09-08,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,3,32.85
+HD-05511,2026-09-08,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,51.84
+HD-05511,2026-09-08,Hilltop Dairy,cheddar,"partial case, 3.75 kg of case 2 x 2.5 kg",3.75,kg,1,52.64
+LS-06464,2026-09-08,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,122.73
+LS-06464,2026-09-08,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,100.82
+NP-04848,2026-09-08,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,2,64.40
+NP-04848,2026-09-08,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,1,41.67
+RP-08912,2026-09-09,Riverbend Produce,tomatoes,case 10 kg,10,kg,2,45.23
+RP-08912,2026-09-09,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.64
+RP-08912,2026-09-09,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.91
+RP-08912,2026-09-09,Riverbend Produce,romaine,case 6 kg,6,kg,2,31.09
+RP-08912,2026-09-09,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,24.95
+RP-08912,2026-09-09,Riverbend Produce,lemons,case 100 each,100,each,3,47.19
+RP-08912,2026-09-09,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.52
+RP-08912,2026-09-09,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.13
+RP-08912,2026-09-09,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.03
+RP-08912,2026-09-09,Riverbend Produce,carrots,sack 10 kg,10,kg,1,18.19
+SB-07000,2026-09-09,Summit Beverage Supply,coffee beans,bag 5 x 1 kg,5,kg,1,128.36
+SB-07000,2026-09-09,Summit Beverage Supply,tea leaves,bag 1 kg,1,kg,1,32.37
+SB-07000,2026-09-09,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,2,16.18
+CM-05224,2026-09-10,Copperline Meats,ground beef,case 20 lb,20,lb,7,117.98
+GD-05283,2026-09-10,Granary Dry Goods,flour,sack 25 kg,25,kg,2,27.03
+GD-05283,2026-09-10,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,4,41.43
+GD-05283,2026-09-10,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,26.81
+GD-05283,2026-09-10,Granary Dry Goods,olive oil,tin 5 l,5,l,3,50.72
+GD-05283,2026-09-10,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,12.30
+GD-05283,2026-09-10,Granary Dry Goods,burger buns,case 48 each,48,each,3,29.53
+GD-05283,2026-09-10,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,2,47.91
+GD-05283,2026-09-10,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,59.24
+GD-05283,2026-09-10,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,2,43.40
+NP-04849,2026-09-10,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,4,65.01
+NP-04849,2026-09-10,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,3,42.04
+HD-05512,2026-09-11,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,97.52
+HD-05512,2026-09-11,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,52.77
+HD-05512,2026-09-11,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,45.87
+HD-05512,2026-09-11,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,32.61
+HD-05512,2026-09-11,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,52.01
+LS-06465,2026-09-11,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,123.35
+LS-06465,2026-09-11,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,100.82
+RP-08913,2026-09-11,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.69
+RP-08913,2026-09-11,Riverbend Produce,garlic,bag 2 kg,2,kg,1,17.98
+RP-08913,2026-09-11,Riverbend Produce,romaine,case 6 kg,6,kg,1,30.91
+RP-08913,2026-09-11,Riverbend Produce,potatoes,sack 20 kg,20,kg,2,24.98
+RP-08913,2026-09-11,Riverbend Produce,lemons,case 100 each,100,each,2,47.45
+RP-08913,2026-09-11,Riverbend Produce,basil,box 0.5 kg,0.5,kg,2,12.49
+RP-08913,2026-09-11,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.13
+RP-08913,2026-09-11,Riverbend Produce,arugula,case 2 kg,2,kg,1,27.01
+GD-05284,2026-09-14,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,1,41.37
+GD-05284,2026-09-14,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,27.08
+GD-05284,2026-09-14,Granary Dry Goods,olive oil,tin 5 l,5,l,2,50.05
+GD-05284,2026-09-14,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,12.08
+GD-05284,2026-09-14,Granary Dry Goods,burger buns,case 48 each,48,each,3,29.45
+GD-05284,2026-09-14,Granary Dry Goods,breadcrumbs,bag 2 kg,2,kg,1,9.37
+GD-05284,2026-09-14,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,48.56
+GD-05284,2026-09-14,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,59.23
+RP-08914,2026-09-14,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,45.51
+RP-08914,2026-09-14,Riverbend Produce,romaine,case 6 kg,6,kg,2,30.62
+RP-08914,2026-09-14,Riverbend Produce,potatoes,sack 20 kg,20,kg,2,24.58
+RP-08914,2026-09-14,Riverbend Produce,lemons,case 100 each,100,each,1,47.86
+RP-08914,2026-09-14,Riverbend Produce,basil,box 0.5 kg,0.5,kg,1,12.57
+CM-05225,2026-09-15,Copperline Meats,ground beef,case 20 lb,20,lb,1,123.56
+HD-05513,2026-09-15,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,1,96.87
+HD-05513,2026-09-15,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,53.49
+HD-05513,2026-09-15,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,46.78
+HD-05513,2026-09-15,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,32.77
+HD-05513,2026-09-15,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,52.35
+HD-05513,2026-09-15,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,70.11
+LS-06466,2026-09-15,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,124.49
+LS-06466,2026-09-15,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,104.71
+NP-04850,2026-09-15,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,1,41.89
+RP-08915,2026-09-16,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,46.04
+RP-08915,2026-09-16,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.62
+RP-08915,2026-09-16,Riverbend Produce,garlic,bag 2 kg,2,kg,2,17.84
+RP-08915,2026-09-16,Riverbend Produce,romaine,case 6 kg,6,kg,2,30.54
+RP-08915,2026-09-16,Riverbend Produce,potatoes,sack 20 kg,20,kg,3,24.38
+RP-08915,2026-09-16,Riverbend Produce,lemons,case 100 each,100,each,3,47.73
+RP-08915,2026-09-16,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.62
+RP-08915,2026-09-16,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.41
+RP-08915,2026-09-16,Riverbend Produce,arugula,case 2 kg,2,kg,1,26.92
+RP-08915,2026-09-16,Riverbend Produce,carrots,sack 10 kg,10,kg,1,18.00
+SB-07001,2026-09-16,Summit Beverage Supply,coffee beans,bag 5 x 1 kg,5,kg,1,125.80
+SB-07001,2026-09-16,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,4,16.16
+CM-05226,2026-09-17,Copperline Meats,ground beef,case 20 lb,20,lb,7,123.16
+GD-05285,2026-09-17,Granary Dry Goods,flour,sack 25 kg,25,kg,1,26.67
+GD-05285,2026-09-17,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,3,41.77
+GD-05285,2026-09-17,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,26.78
+GD-05285,2026-09-17,Granary Dry Goods,olive oil,tin 5 l,5,l,4,50.29
+GD-05285,2026-09-17,Granary Dry Goods,burger buns,case 48 each,48,each,3,29.56
+GD-05285,2026-09-17,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,48.75
+GD-05285,2026-09-17,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,1,58.79
+GD-05285,2026-09-17,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,2,44.24
+NP-04851,2026-09-17,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,5,64.96
+NP-04851,2026-09-17,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,4,41.33
+HD-05514,2026-09-18,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,97.04
+HD-05514,2026-09-18,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,53.85
+HD-05514,2026-09-18,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,47.21
+HD-05514,2026-09-18,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,32.88
+HD-05514,2026-09-18,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,70.69
+LS-06467,2026-09-18,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,2,124.63
+LS-06467,2026-09-18,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,104.79
+RP-08916,2026-09-18,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,45.30
+RP-08916,2026-09-18,Riverbend Produce,onions,sack 10 kg,10,kg,2,17.60
+RP-08916,2026-09-18,Riverbend Produce,romaine,case 6 kg,6,kg,2,30.99
+RP-08916,2026-09-18,Riverbend Produce,potatoes,sack 20 kg,20,kg,3,24.70
+RP-08916,2026-09-18,Riverbend Produce,lemons,case 100 each,100,each,2,47.52
+RP-08916,2026-09-18,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.71
+RP-08916,2026-09-18,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.77
+RP-08916,2026-09-18,Riverbend Produce,arugula,"partial case, 1.5 kg of case 2 kg",1.5,kg,1,20.31
+GD-05286,2026-09-21,Granary Dry Goods,flour,"partial case, 12.5 kg of sack 25 kg",12.5,kg,1,13.32
+GD-05286,2026-09-21,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,1,40.76
+GD-05286,2026-09-21,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,27.00
+GD-05286,2026-09-21,Granary Dry Goods,olive oil,tin 5 l,5,l,1,50.32
+GD-05286,2026-09-21,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,12.13
+GD-05286,2026-09-21,Granary Dry Goods,burger buns,case 48 each,48,each,1,29.25
+GD-05286,2026-09-21,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,48.04
+GD-05286,2026-09-21,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,1,43.46
+GD-05286,2026-09-21,Granary Dry Goods,black pepper,tub 0.5 kg,0.5,kg,1,11.74
+GD-05286,2026-09-21,Granary Dry Goods,salt,box 3 kg,3,kg,1,4.60
+RP-08917,2026-09-21,Riverbend Produce,garlic,bag 2 kg,2,kg,1,18.10
+RP-08917,2026-09-21,Riverbend Produce,potatoes,sack 20 kg,20,kg,1,23.85
+RP-08917,2026-09-21,Riverbend Produce,basil,box 0.5 kg,0.5,kg,1,13.02
+RP-08917,2026-09-21,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,37.56
+RP-08917,2026-09-21,Riverbend Produce,chives,box 0.25 kg,0.25,kg,1,8.28
+RP-08917,2026-09-21,Riverbend Produce,parsley,box 0.5 kg,0.5,kg,1,6.04
+CM-05227,2026-09-22,Copperline Meats,ground beef,case 20 lb,20,lb,1,127.02
+HD-05515,2026-09-22,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,1,98.01
+HD-05515,2026-09-22,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,54.43
+HD-05515,2026-09-22,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,46.88
+HD-05515,2026-09-22,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,33.58
+HD-05515,2026-09-22,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,51.71
+HD-05515,2026-09-22,Hilltop Dairy,cheddar,case 2 x 2.5 kg,5,kg,1,69.80
+LS-06468,2026-09-22,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,2,121.99
+LS-06468,2026-09-22,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,2,105.43
+NP-04852,2026-09-22,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,1,64.84
+RP-08918,2026-09-23,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,46.10
+RP-08918,2026-09-23,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.63
+RP-08918,2026-09-23,Riverbend Produce,garlic,bag 2 kg,2,kg,1,18.14
+RP-08918,2026-09-23,Riverbend Produce,romaine,case 6 kg,6,kg,3,30.32
+RP-08918,2026-09-23,Riverbend Produce,potatoes,sack 20 kg,20,kg,4,24.16
+RP-08918,2026-09-23,Riverbend Produce,lemons,case 100 each,100,each,3,48.46
+RP-08918,2026-09-23,Riverbend Produce,basil,box 0.5 kg,0.5,kg,3,12.99
+RP-08918,2026-09-23,Riverbend Produce,mushrooms,case 3 kg,3,kg,2,29.49
+RP-08918,2026-09-23,Riverbend Produce,arugula,case 2 kg,2,kg,2,26.79
+RP-08918,2026-09-23,Riverbend Produce,carrots,sack 10 kg,10,kg,1,17.89
+SB-07002,2026-09-23,Summit Beverage Supply,tea leaves,bag 1 kg,1,kg,1,32.94
+SB-07002,2026-09-23,Summit Beverage Supply,sparkling water,case 24 x 0.75 l,18,l,2,16.34
+CM-05228,2026-09-24,Copperline Meats,ground beef,case 20 lb,20,lb,7,127.66
+GD-05287,2026-09-24,Granary Dry Goods,flour,sack 25 kg,25,kg,2,26.80
+GD-05287,2026-09-24,Granary Dry Goods,pappardelle,case 6 x 1 kg,6,kg,3,41.19
+GD-05287,2026-09-24,Granary Dry Goods,arborio rice,case 5 kg,5,kg,2,26.86
+GD-05287,2026-09-24,Granary Dry Goods,olive oil,tin 5 l,5,l,4,50.08
+GD-05287,2026-09-24,Granary Dry Goods,sugar,sack 10 kg,10,kg,1,12.12
+GD-05287,2026-09-24,Granary Dry Goods,burger buns,case 48 each,48,each,3,29.69
+GD-05287,2026-09-24,Granary Dry Goods,breadcrumbs,bag 2 kg,2,kg,1,9.42
+GD-05287,2026-09-24,Granary Dry Goods,dark chocolate,box 2.5 kg,2.5,kg,1,48.74
+GD-05287,2026-09-24,Granary Dry Goods,sourdough loaf,crate 12 each,12,each,2,59.39
+GD-05287,2026-09-24,Granary Dry Goods,crushed tomatoes,case 6 x 2.5 kg,15,kg,2,44.06
+NP-04853,2026-09-24,Northfield Provisions,chicken breast,case 4 x 2 kg,8,kg,4,65.31
+NP-04853,2026-09-24,Northfield Provisions,pork shoulder,case 2 x 4 kg,8,kg,4,42.48
+HD-05516,2026-09-25,Hilltop Dairy,mozzarella,case 4 x 2.5 kg,10,kg,2,99.22
+HD-05516,2026-09-25,Hilltop Dairy,parmesan,piece 2 kg,2,kg,2,54.49
+HD-05516,2026-09-25,Hilltop Dairy,butter,case 10 x 0.5 kg,5,kg,1,47.52
+HD-05516,2026-09-25,Hilltop Dairy,heavy cream,case 6 x 1 l,6,l,2,33.75
+HD-05516,2026-09-25,Hilltop Dairy,eggs,case 15 dozen,15,dozen,1,51.59
+LS-06469,2026-09-25,Lakeshore Seafood,salmon fillet,box 5 kg,5,kg,3,123.07
+LS-06469,2026-09-25,Lakeshore Seafood,shrimp,box 5 x 1 kg,5,kg,1,105.75
+RP-08919,2026-09-25,Riverbend Produce,tomatoes,case 10 kg,10,kg,1,46.33
+RP-08919,2026-09-25,Riverbend Produce,onions,sack 10 kg,10,kg,1,17.95
+RP-08919,2026-09-25,Riverbend Produce,garlic,bag 2 kg,2,kg,1,18.05
+RP-08919,2026-09-25,Riverbend Produce,romaine,case 6 kg,6,kg,2,30.69
+RP-08919,2026-09-25,Riverbend Produce,potatoes,sack 20 kg,20,kg,3,24.05
+RP-08919,2026-09-25,Riverbend Produce,lemons,case 100 each,100,each,3,47.82
+RP-08919,2026-09-25,Riverbend Produce,basil,box 0.5 kg,0.5,kg,2,12.91
+RP-08919,2026-09-25,Riverbend Produce,mushrooms,case 3 kg,3,kg,1,29.17
+RP-08919,2026-09-25,Riverbend Produce,carrots,sack 10 kg,10,kg,1,17.94

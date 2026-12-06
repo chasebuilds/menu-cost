@@ -1,0 +1,16 @@
+ingredient,from_unit,to_unit,factor
+,kg,g,1000
+,lb,g,453.59237
+,oz,g,28.349523125
+,l,ml,1000
+,cup,ml,236.5882365
+,tbsp,ml,14.78676478125
+,tsp,ml,4.92892159375
+,dozen,each,12
+,bunch,each,1
+flour,cup,g,125
+sugar,cup,g,200
+parmesan,tbsp,g,5
+butter,tbsp,g,14.2
+eggs,each,g,50
+olive oil,l,kg,0.91
